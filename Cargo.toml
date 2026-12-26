@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/sco-core",
+    "crates/sco-capture",
+    "crates/sco-audio",
+    "crates/sco-camera",
+    "crates/sco-compositor",
+    "crates/sco-encoder",
+    "crates/sco-ffi",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Proprietary"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
