@@ -15,6 +15,7 @@ enum PermissionManager {
 
     /// True when ScreenCaptureKit can enumerate content — i.e. Screen
     /// Recording permission already granted.
+    @available(macOS 12.3, *)
     static func screenCaptureAuthorized() async -> Bool {
         do {
             _ = try await SCShareableContent.excludingDesktopWindows(

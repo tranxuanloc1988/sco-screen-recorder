@@ -17,6 +17,8 @@ final class CameraEngine: NSObject, AVCaptureVideoDataOutputSampleBufferDelegate
     private var latest: CIImage?
 
     var onError: ((String) -> Void)?
+    /// Every captured frame — used by the preview panel.
+    var onFrame: ((CIImage) -> Void)?
 
     /// Fast presence check — V3 parity: a bad id is a hard PREPARING
     /// error, never a silent drop.
@@ -66,6 +68,8 @@ final class CameraEngine: NSObject, AVCaptureVideoDataOutputSampleBufferDelegate
         s.startRunning()
         session = s
         output = out
+        AudioEngine.dlog(
+            "cam start dev=\(dev.localizedName) auth=\(AVCaptureDevice.authorizationStatus(for: .video).rawValue)")
     }
 
     /// Preview-only session (UI warm capture) — same pipeline.
@@ -93,13 +97,23 @@ final class CameraEngine: NSObject, AVCaptureVideoDataOutputSampleBufferDelegate
 
     // MARK: - AVCaptureVideoDataOutputSampleBufferDelegate
 
+    private var cbCount = 0
+
     func captureOutput(_ output: AVCaptureOutput,
                        didOutput sampleBuffer: CMSampleBuffer,
                        from connection: AVCaptureConnection) {
-        guard let pb = CMSampleBufferGetImageBuffer(sampleBuffer) else { return }
+        cbCount += 1
+        guard let pb = CMSampleBufferGetImageBuffer(sampleBuffer) else {
+            AudioEngine.dlog("cam cb#\(cbCount) no imageBuffer")
+            return
+        }
         let img = CIImage(cvPixelBuffer: pb)
+        if cbCount <= 3 {
+            AudioEngine.dlog("cam cb#\(cbCount) extent=\(img.extent)")
+        }
         frameLock.lock()
         latest = img
         frameLock.unlock()
+        onFrame?(img)
     }
 }

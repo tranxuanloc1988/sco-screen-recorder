@@ -1,4 +1,5 @@
 import SwiftUI
+import UniformTypeIdentifiers
 
 struct ContentView: View {
     @EnvironmentObject private var model: RecordingViewModel
@@ -70,24 +71,61 @@ struct ContentView: View {
                         }
                         Toggle("Backup mic (.m4a)", isOn: $model.mic2Enabled)
                     }
+                    if model.micEnabled || model.systemAudioEnabled {
+                        HStack(spacing: 12) {
+                            if model.micEnabled {
+                                Text("Mic vol")
+                                Slider(value: $model.micVolume,
+                                       in: 0...2).frame(width: 110)
+                            }
+                            if model.systemAudioEnabled {
+                                Text("Sys vol")
+                                Slider(value: $model.systemVolume,
+                                       in: 0...2).frame(width: 110)
+                            }
+                        }
+                    }
                 }
             }
 
             // Camera
             GroupBox("Camera overlay") {
-                HStack {
-                    Toggle("Camera", isOn: $model.camEnabled)
-                    Picker("", selection: $model.selectedCam) {
-                        Text("Default").tag(String?.none)
-                        ForEach(model.cams, id: \.id) {
-                            Text($0.name).tag(String?.some($0.id))
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack {
+                        Toggle("Camera", isOn: $model.camEnabled)
+                        Picker("", selection: $model.selectedCam) {
+                            Text("Default").tag(String?.none)
+                            ForEach(model.cams, id: \.id) {
+                                Text($0.name).tag(String?.some($0.id))
+                            }
+                        }.disabled(!model.camEnabled)
+                        Picker("", selection: $model.camShape) {
+                            Text("Rect").tag(0)
+                            Text("Circle").tag(1)
+                            Text("Rounded").tag(2)
+                        }.frame(width: 90).disabled(!model.camEnabled)
+                    }
+                    HStack {
+                        Picker("Position", selection: $model.camPosition) {
+                            ForEach(
+                                Array([
+                                    "Top-left","Top","Top-right",
+                                    "Center-left","Center","Center-right",
+                                    "Bottom-left","Bottom","Bottom-right",
+                                ].enumerated()), id: \.offset) {
+                                Text($0.element).tag($0.offset)
+                            }
                         }
-                    }.disabled(!model.camEnabled)
-                    Picker("", selection: $model.camShape) {
-                        Text("Rect").tag(0)
-                        Text("Circle").tag(1)
-                        Text("Rounded").tag(2)
-                    }.frame(width: 90).disabled(!model.camEnabled)
+                        .frame(width: 160).disabled(!model.camEnabled)
+                        Text("Size")
+                        Slider(value: $model.camSizePct,
+                               in: 10...50).frame(width: 90)
+                            .disabled(!model.camEnabled)
+                        Text("\(Int(model.camSizePct))%")
+                            .font(.caption).frame(width: 34)
+                        Toggle("Mirror", isOn: $model.camMirror)
+                            .disabled(!model.camEnabled)
+                    }
                 }
             }
 
@@ -101,6 +139,47 @@ struct ContentView: View {
                 Toggle("Cursor", isOn: $model.showCursor)
                 Stepper("Countdown \(model.countdownSecs)s",
                         value: $model.countdownSecs, in: 0...10)
+            }
+
+            // Manual output overrides
+            GroupBox("Output settings") {
+                HStack(spacing: 12) {
+                    Picker("Codec", selection: $model.codec) {
+                        Text("H.264").tag("h264")
+                        Text("HEVC").tag("hevc")
+                    }.frame(width: 130)
+                    Picker("Res", selection: $model.resolution) {
+                        Text("Source").tag("Source")
+                        Text("1920x1080").tag("1920x1080")
+                        Text("1280x720").tag("1280x720")
+                        Text("960x540").tag("960x540")
+                    }.frame(width: 130)
+                    Picker("FPS", selection: $model.fps) {
+                        Text("Auto").tag(0)
+                        Text("15").tag(15)
+                        Text("24").tag(24)
+                        Text("30").tag(30)
+                        Text("60").tag(60)
+                    }.frame(width: 90)
+                    Text("Mbps")
+                    Slider(value: $model.bitrateMbps,
+                           in: 0...40).frame(width: 90)
+                    Text(model.bitrateMbps == 0
+                         ? "auto" : String(format: "%.0f",
+                                           model.bitrateMbps))
+                        .font(.caption).frame(width: 34)
+                }
+            }
+
+            // Branding
+            GroupBox("Branding") {
+                HStack {
+                    Text("Header")
+                    BannerField(path: $model.headerPath)
+                    Text("Footer")
+                    BannerField(path: $model.footerPath)
+                    Toggle("Overlay", isOn: $model.brandingOverlay)
+                }
             }
 
             // Output
@@ -123,10 +202,43 @@ struct ContentView: View {
                 Text(err).foregroundStyle(.red).font(.caption)
             }
 
+            if !model.statsText.isEmpty {
+                Text(model.statsText)
+                    .font(.system(.caption, design: .monospaced))
+                    .foregroundStyle(.secondary)
+            }
+
+            if !model.history.isEmpty {
+                GroupBox("Recent") {
+                    VStack(alignment: .leading, spacing: 2) {
+                        ForEach(model.history.prefix(3),
+                                id: \.self) { p in
+                            HStack {
+                                Text(URL(fileURLWithPath: p)
+                                    .lastPathComponent)
+                                    .lineLimit(1)
+                                    .truncationMode(.middle)
+                                    .font(.caption)
+                                Spacer()
+                                Button("Show") {
+                                    NSWorkspace.shared
+                                        .activateFileViewerSelecting(
+                                            [URL(fileURLWithPath: p)])
+                                }
+                                .font(.caption)
+                            }
+                        }
+                    }
+                }
+            }
+
             Divider()
             HStack {
                 RecordingControlsView()
                 Spacer()
+                Button("Quick bar") {
+                    QuickActionPanelController.shared.toggle(model: model)
+                }
                 Button("Refresh devices") {
                     Task { await model.refreshDevices() }
                 }
@@ -136,7 +248,35 @@ struct ContentView: View {
                 .foregroundStyle(.secondary)
         }
         .padding(16)
-        .frame(minWidth: 520)
-        .task { await model.refreshDevices() }
+        .frame(minWidth: 560)
+        .task {
+            await model.refreshDevices()
+            QuickActionPanelController.shared.show(model: model)
+            StatusBarController.shared.install(model: model)
+        }
+    }
+}
+
+/// Image-file picker row for header/footer banners.
+private struct BannerField: View {
+    @Binding var path: String
+    var body: some View {
+        HStack {
+            Text(path.isEmpty ? "—"
+                 : URL(fileURLWithPath: path).lastPathComponent)
+                .lineLimit(1).truncationMode(.middle)
+                .font(.caption).frame(maxWidth: 90)
+            Button("…") {
+                let p = NSOpenPanel()
+                p.allowedContentTypes = [.png, .jpeg, .tiff]
+                if p.runModal() == .OK, let u = p.url {
+                    path = u.path
+                }
+            }
+            .font(.caption)
+            if !path.isEmpty {
+                Button("×") { path = "" }.font(.caption)
+            }
+        }
     }
 }

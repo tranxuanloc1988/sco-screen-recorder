@@ -5,6 +5,8 @@ set -euo pipefail
 
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 TARGET="${1:-$ROOT/dist/SCO Screen Recorder.app}"
+# Absolute path — the ditto step below cd's into TARGET's dir.
+TARGET="$(cd "$(dirname "$TARGET")" && pwd)/$(basename "$TARGET")"
 KEY=~/scohos/AuthKey_956BW695HX.p8
 KEYID=956BW695HX
 ISSUER=88e08ee5-ba3e-4e2f-a117-89d7a5d3c801

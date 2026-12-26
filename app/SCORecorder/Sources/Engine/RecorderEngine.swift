@@ -28,6 +28,14 @@ final class RecorderEngine {
         var brandingFooter: String?
         var brandingOverlayLayout = false
         var hwTier: UInt8 = 0
+        /// "h264" (default) or "hevc" — VideoToolbox via AVAssetWriter.
+        var codec: String = "h264"
+        /// Manual output overrides — nil = take from `profile`.
+        /// All four are sent together; Rust validates the manual set.
+        var width: Int?
+        var height: Int?
+        var fps: Int32?
+        var bitrate: Int?
 
         var json: String {
             var d: [String: Any] = [
@@ -49,6 +57,13 @@ final class RecorderEngine {
             if let r = region {
                 d["region"] = [r.0, r.1, r.2, r.3]
             }
+            if let w = width, let h = height {
+                // Rust applies the manual set only when "width" is sent.
+                d["width"] = w
+                d["height"] = h
+                d["fps"] = Int(fps ?? 30)
+                d["bitrate"] = bitrate ?? 6_000_000
+            }
             return (try? String(
                 data: JSONSerialization.data(withJSONObject: d),
                 encoding: .utf8)) ?? "{}"
@@ -64,6 +79,8 @@ final class RecorderEngine {
     private var config: Config?
     private var lastPts: CMTime = .zero
     private var countdownTimer: Timer?
+    /// Preview session adopted at record start (V3 warm handoff).
+    var warmCamera: CameraEngine?
 
     /// Events hop to the caller's queue (main thread for the VM).
     var onEvent: (([String: Any]) -> Void)?
@@ -128,6 +145,7 @@ final class RecorderEngine {
             finalURL: cfg.output,
             width: resolvedWidth(cfg), height: resolvedHeight(cfg),
             fps: resolvedFps(cfg), bitrate: resolvedBitrate(cfg),
+            codec: cfg.codec,
             wantAudio: wantAudio, mic2: cfg.audioMic2 != nil)
         writer = w
 
@@ -146,6 +164,7 @@ final class RecorderEngine {
         audio.onMixed = { [weak self] sb in
             self?.writer?.appendAudio(sampleBuffer: sb)
             self?.stat("audio", 1)
+            AudioEngine.dlog("onMixed append")
         }
         audio.onMic2 = { [weak self] sb in
             self?.writer?.appendMic2(sampleBuffer: sb)
@@ -160,7 +179,8 @@ final class RecorderEngine {
                     NSLocalizedDescriptionKey:
                         "camera device not present: \(camId)"])
             }
-            try cam.start(deviceId: camId.isEmpty ? nil : camId, warm: nil)
+            try cam.start(deviceId: camId.isEmpty ? nil : camId,
+                          warm: warmCamera)
             cam.onError = { [weak self] e in self?.fail(e) }
             camera = cam
         }
@@ -216,12 +236,12 @@ final class RecorderEngine {
                     return
                 }
                 remaining = remaining > 0 ? remaining - 1 : 0
-                self.sco_engine_tick_countdown(h)
-                self.sco_engine_set_preparing(
+                sco_engine_tick_countdown(h)
+                sco_engine_set_preparing(
                     h, "starting in \(remaining)s")
                 if remaining == 0 {
                     t.invalidate()
-                    self.sco_engine_mark_recording(h)
+                    sco_engine_mark_recording(h)
                 }
             }
         } else {

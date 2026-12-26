@@ -10,9 +10,16 @@ final class Compositor {
 
     struct OverlaySpec {
         enum Shape { case rect, circle, rounded }
+        /// Nine-slot placement grid — used when `rect` is nil.
+        enum Position: Int, CaseIterable {
+            case topLeft, top, topRight
+            case left, center, right
+            case bottomLeft, bottom, bottomRight
+        }
         var shape: Shape = .rect
-        /// Normalized rect in output space; nil = preset bottom-right.
+        /// Normalized rect in output space; nil = preset placement grid.
         var rect: CGRect?
+        var position: Position = .bottomRight
         var sizeFrac: CGFloat = 0.25
         var margin: CGFloat = 16
         var cornerRadius: CGFloat = 0
@@ -159,10 +166,21 @@ final class Compositor {
         let sy = spec.rect == nil ? ow / camExtent.width
                                   : spec.rect!.width / camExtent.width
         let oh = camExtent.height * sy
-        let rect = spec.rect ?? CGRect(
-            x: CGFloat(outW) - ow - spec.margin,
-            y: spec.margin,
-            width: ow, height: oh)
+        let rect = spec.rect ?? {
+            let W = CGFloat(outW), H = CGFloat(outH), m = spec.margin
+            let x: CGFloat = switch spec.position {
+            case .topLeft, .left, .bottomLeft: m
+            case .top, .center, .bottom: (W - ow) / 2
+            case .topRight, .right, .bottomRight: W - ow - m
+            }
+            // Output space is bottom-left origin (CoreImage).
+            let y: CGFloat = switch spec.position {
+            case .topLeft, .top, .topRight: H - oh - m
+            case .left, .center, .right: (H - oh) / 2
+            case .bottomLeft, .bottom, .bottomRight: m
+            }
+            return CGRect(x: x, y: y, width: ow, height: oh)
+        }()
         let ox = spec.rect == nil ? rect.minX : rect.minX * CGFloat(outW)
         let oy = spec.rect == nil ? rect.minY : (1 - rect.minY) * CGFloat(outH) - oh
         let rw = spec.rect == nil ? ow : rect.width * CGFloat(outW)

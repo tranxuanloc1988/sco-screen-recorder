@@ -44,14 +44,14 @@ enum Devices {
 
     static func microphones() -> [AVCaptureDevice] {
         AVCaptureDevice.DiscoverySession(
-            deviceTypes: [.external, .microphone],
+            deviceTypes: [.builtInMicrophone, .externalUnknown],
             mediaType: .audio, position: .unspecified
         ).devices
     }
 
     static func cameras() -> [AVCaptureDevice] {
         AVCaptureDevice.DiscoverySession(
-            deviceTypes: [.external, .builtInWideAngleCamera],
+            deviceTypes: [.externalUnknown, .builtInWideAngleCamera],
             mediaType: .video, position: .unspecified
         ).devices
     }

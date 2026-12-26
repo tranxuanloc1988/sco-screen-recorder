@@ -50,7 +50,12 @@ final class RecordingViewModel: ObservableObject {
     @Published var systemVolume: Float = 1.0
     @Published var cams: [(id: String, name: String)] = []
     @Published var selectedCam: String?
-    @Published var camEnabled = false
+    @Published var camEnabled = false {
+        didSet {
+            if camEnabled { startCamPreview() }
+            else { stopCamPreview() }
+        }
+    }
     @Published var camMirror = false
     @Published var camShape = 0  // 0 rect, 1 circle, 2 rounded
     @Published var camSizePct: Double = 25
@@ -60,6 +65,17 @@ final class RecordingViewModel: ObservableObject {
     @Published var showCursor = true
     @Published var headerPath = ""
     @Published var footerPath = ""
+    @Published var brandingOverlay = false
+
+    // Manual output overrides — "Source" keeps the profile value.
+    @Published var codec = "h264"
+    @Published var resolution = "Source"
+    @Published var fps = 0                // 0 = profile default
+    @Published var bitrateMbps: Double = 0 // 0 = profile default
+    @Published var camPosition = 8        // 0..8 grid, 8 = bottom-right
+    @Published var mic2Volume: Float = 1.0
+    @Published private(set) var statsText = ""
+    @Published private(set) var history: [String] = []
 
     var systemAudioSupported: Bool { AudioEngine.systemAudioSupported }
     var canStart: Bool { state == .idle || state == .done || state == .failed }
@@ -69,9 +85,12 @@ final class RecordingViewModel: ObservableObject {
 
     private var engine: RecorderEngine?
     private var tickTimer: Timer?
+    private var previewCam: CameraEngine?
 
     init() {
         loadProfiles()
+        history = UserDefaults.standard
+            .stringArray(forKey: "rec.history") ?? []
     }
 
     private func loadProfiles() {
@@ -112,6 +131,20 @@ final class RecordingViewModel: ObservableObject {
 
     func start() {
         lastError = nil
+        // TCC first — mic/camera sessions deliver zero buffers when
+        // permission is undetermined/denied (no error, just silence).
+        Task {
+            if micEnabled || mic2Enabled {
+                _ = await PermissionManager.requestMicrophone()
+            }
+            if camEnabled {
+                _ = await PermissionManager.requestCamera()
+            }
+            startSession()
+        }
+    }
+
+    private func startSession() {
         var cfg = RecorderEngine.Config(
             profile: profile,
             output: RecorderEngine.defaultOutput(in: outputURL),
@@ -133,17 +166,35 @@ final class RecordingViewModel: ObservableObject {
         cfg.audioSystem = systemAudioEnabled && systemAudioSupported
         cfg.audioSystemVolume = systemVolume
         cfg.audioMic2 = mic2Enabled ? (selectedMic2 ?? "") : nil
+        cfg.audioMic2Volume = mic2Volume
         cfg.camera = camEnabled ? (selectedCam ?? "") : nil
         cfg.cameraOverlay = Compositor.OverlaySpec(
             shape: [.rect, .circle, .rounded][camShape],
+            position: Compositor.OverlaySpec.Position(
+                rawValue: camPosition) ?? .bottomRight,
             sizeFrac: camSizePct / 100,
             mirror: camMirror)
         cfg.countdownSecs = UInt32(countdownSecs)
         cfg.showCursor = showCursor
         cfg.brandingHeader = headerPath.isEmpty ? nil : headerPath
         cfg.brandingFooter = footerPath.isEmpty ? nil : footerPath
+        cfg.brandingOverlayLayout = brandingOverlay
+        cfg.codec = codec
+        let wh = resolution.split(separator: "x").compactMap { Int($0) }
+        if resolution != "Source", wh.count == 2 {
+            cfg.width = wh[0]
+            cfg.height = wh[1]
+            cfg.fps = Int32(fps > 0 ? fps : 30)
+            cfg.bitrate = Int(bitrateMbps > 0
+                ? bitrateMbps * 1_000_000 : 6_000_000)
+        }
 
         let e = RecorderEngine()
+        // Warm handoff — preview session keeps the USB negotiate out
+        // of the record path; panel hides while recording.
+        e.warmCamera = previewCam
+        previewCam = nil
+        CameraPreviewPanelController.shared.hide()
         e.onEvent = { [weak self] ev in
             guard let self else { return }
             let t = ev["type"] as? String ?? ""
@@ -189,12 +240,52 @@ final class RecordingViewModel: ObservableObject {
                 self?.engine?.free()
                 self?.engine = nil
                 self?.stopTick()
+                // Recorder stopped the adopted session — re-open the
+                // preview if the camera is still enabled.
+                if self?.camEnabled == true,
+                   self?.previewCam == nil {
+                    self?.startCamPreview()
+                }
             }
         }
     }
 
     func applicationWillTerminate() {
+        previewCam?.stop()
         engine?.abort()
+    }
+
+    // MARK: - Camera preview (V3 warm handoff)
+
+    private func startCamPreview() {
+        Task {
+            guard await PermissionManager.requestCamera() else {
+                camEnabled = false
+                lastError = "camera permission denied"
+                return
+            }
+            let eng = CameraEngine()
+            do {
+                try eng.startPreview(deviceId: selectedCam)
+                eng.onFrame = {
+                    CameraPreviewPanelController.shared
+                        .previewModel.publish($0)
+                }
+                previewCam = eng
+                CameraPreviewPanelController.shared.show(model: self)
+            } catch {
+                lastError = error.localizedDescription
+                camEnabled = false
+            }
+        }
+    }
+
+    /// Only called on toggle-off — during record start ownership of
+    /// the session moves to the recorder (don't stop it here).
+    private func stopCamPreview() {
+        CameraPreviewPanelController.shared.hide()
+        previewCam?.stop()
+        previewCam = nil
     }
 
     // MARK: - State mapping
@@ -223,6 +314,10 @@ final class RecordingViewModel: ObservableObject {
                    as? [String: Any],
                let out = obj["output"] as? String {
                 statusLine = "Saved: \(out)"
+                history.insert(out, at: 0)
+                if history.count > 20 { history.removeLast() }
+                UserDefaults.standard.set(
+                    history, forKey: "rec.history")
             }
             engine?.free()
             engine = nil
@@ -238,17 +333,26 @@ final class RecordingViewModel: ObservableObject {
         tickTimer?.invalidate()
         tickTimer = Timer.scheduledTimer(
             withTimeInterval: 0.5, repeats: true) { [weak self] _ in
+            guard let vm = self else { return }
             Task { @MainActor in
-                guard let self, let e = self.engine else { return }
-                let ms = e.reportJSON()
+                guard let e = vm.engine else { return }
+                let obj = e.reportJSON()
                     .flatMap { $0.data(using: .utf8) }
                     .flatMap {
                         (try? JSONSerialization.jsonObject(with: $0))
                             as? [String: Any]
-                    }?["recording_ms"] as? Int ?? 0
+                    }
+                let ms = obj?["recording_ms"] as? Int ?? 0
                 let s = ms / 1000
-                self.elapsedText = String(
+                vm.elapsedText = String(
                     format: "%02d:%02d", s / 60, s % 60)
+                if let st = obj?["stats"] as? [String: Any] {
+                    let enc = st["encoded_frames"] as? Int ?? 0
+                    let drop = st["dropped_frames"] as? Int ?? 0
+                    let fps = s > 0 ? enc / max(s, 1) : 0
+                    vm.statsText =
+                        "enc \(enc) · ~\(fps)fps · drop \(drop)"
+                }
             }
         }
     }

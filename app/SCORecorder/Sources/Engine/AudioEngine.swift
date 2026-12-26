@@ -7,6 +7,20 @@ import CoreMedia
 /// separate callback (`.mic2.m4a` sidecar, never mixed).
 final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate {
 
+    /// Debug log — /tmp/sco-audio.log, truncated per session.
+    static var debugLog = true
+    static func dlog(_ s: String) {
+        guard debugLog else { return }
+        let line = "\(Date()): \(s)\n"
+        let url = URL(fileURLWithPath: "/tmp/sco-audio.log")
+        if let h = try? FileHandle(forWritingTo: url) {
+            h.seekToEndOfFile(); h.write(line.data(using: .utf8)!)
+            try? h.close()
+        } else {
+            try? line.write(to: url, atomically: true, encoding: .utf8)
+        }
+    }
+
     /// True on macOS 13+ — system audio via ScreenCaptureKit; the UI
     /// disables the toggle below this (owner rule).
     static var systemAudioSupported: Bool {
@@ -58,6 +72,17 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
         }
         let input = try AVCaptureDeviceInput(device: dev)
         let output = AVCaptureAudioDataOutput()
+        // Devices deliver int24 interleaved — AVAudioPCMBuffer/
+        // AVAudioConverter reject it (paramErr -50). Request float32
+        // deinterleaved; sample rate stays device-native, the converter
+        // resamples to 48k.
+        output.audioSettings = [
+            AVFormatIDKey: kAudioFormatLinearPCM,
+            AVLinearPCMBitDepthKey: 32,
+            AVLinearPCMIsFloatKey: true,
+            AVLinearPCMIsBigEndianKey: false,
+            AVLinearPCMIsNonInterleaved: true,
+        ]
         output.setSampleBufferDelegate(self, queue: queue)
 
         let s = AVCaptureSession()
@@ -70,6 +95,7 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
         s.addOutput(output)
         s.commitConfiguration()
         s.startRunning()
+        Self.dlog("startMic mic2=\(mic2) dev=\(dev.localizedName) fmt=\(dev.activeFormat)")
 
         if mic2 {
             mic2Session = s
@@ -99,20 +125,31 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
 
     // MARK: - AVCaptureAudioDataOutputSampleBufferDelegate
 
+    private var cbCount = 0
+
     func captureOutput(_ output: AVCaptureOutput,
                        didOutput sampleBuffer: CMSampleBuffer,
                        from connection: AVCaptureConnection) {
-        guard let inBuf = pcmBuffer(from: sampleBuffer) else { return }
+        cbCount += 1
+        guard let inBuf = pcmBuffer(from: sampleBuffer) else {
+            if cbCount <= 5 {
+                let d = CMSampleBufferGetFormatDescription(sampleBuffer)
+                Self.dlog("cb#\(cbCount) pcmBuffer nil fmt=\(String(describing: d))")
+            }
+            return
+        }
+        if cbCount <= 5 {
+            Self.dlog("cb#\(cbCount) fmt=\(inBuf.format) frames=\(inBuf.frameLength)")
+        }
         let pts = CMSampleBufferGetPresentationTimeStamp(sampleBuffer)
 
         if output === mic2Output {
             guard let conv = convert(inBuf, to: Self.targetFormat,
-                                     converter: &mic2Converter),
-                  let sb = sampleBuffer(from: conv, pts: pts)
+                                     converter: &mic2Converter)
             else { return }
-            if mic2Gain != 1 {
-                applyGain(conv, gain: mic2Gain)
-            }
+            applyGain(conv, gain: mic2Gain)
+            guard let sb = makePCMSampleBuffer(from: conv, pts: pts)
+            else { return }
             onMic2?(sb)
             return
         }
@@ -130,7 +167,7 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
         if let sys {
             mixInto(mic: mic, sys: sys, sysGain: sysGain)
         }
-        guard let sb = sampleBuffer(from: mic, pts: pts) else { return }
+        guard let sb = makePCMSampleBuffer(from: mic, pts: pts) else { return }
         onMixed?(sb)
     }
 
@@ -142,7 +179,7 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
         mixLock.unlock()
         guard let sys else { return }
         applyGain(sys, gain: sysGain)
-        if let sb = sampleBuffer(from: sys, pts: pts) {
+        if let sb = makePCMSampleBuffer(from: sys, pts: pts) {
             onMixed?(sb)
         }
     }
@@ -163,9 +200,26 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
     private func pcmBuffer(from sb: CMSampleBuffer) -> AVAudioPCMBuffer? {
         guard let fmtDesc = CMSampleBufferGetFormatDescription(sb),
               let asbd = CMAudioFormatDescriptionGetStreamBasicDescription(fmtDesc),
-              let format = AVAudioFormat(streamDescription: asbd),
               let bb = CMSampleBufferGetDataBuffer(sb)
         else { return nil }
+
+        // Rebuild a canonical AVAudioFormat — ASBD-wrapped formats
+        // carry no channel layout and AVAudioConverter rejects them
+        // (paramErr -50). We only accept float32 deinterleaved here;
+        // mic output is forced to that via audioSettings.
+        let a = asbd.pointee
+        guard a.mFormatID == kAudioFormatLinearPCM,
+              a.mFormatFlags & kAudioFormatFlagIsFloat != 0,
+              a.mFormatFlags & kAudioFormatFlagIsNonInterleaved != 0,
+              let format = AVAudioFormat(
+                  commonFormat: .pcmFormatFloat32,
+                  sampleRate: a.mSampleRate,
+                  channels: AVAudioChannelCount(a.mChannelsPerFrame),
+                  interleaved: false)
+        else {
+            Self.dlog("pcmBuffer unsupported fmt flags=\(a.mFormatFlags) id=\(a.mFormatID)")
+            return nil
+        }
 
         let frames = AVAudioFrameCount(CMSampleBufferGetNumSamples(sb))
         guard let buf = AVAudioPCMBuffer(
@@ -205,18 +259,29 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
                 / buf.format.sampleRate) + 1024
         guard let out = AVAudioPCMBuffer(
             pcmFormat: format, frameCapacity: cap) else { return nil }
-        var error: NSError?
-        var provided = false
-        conv.convert(to: out, error: &error) { _, status in
-            if provided {
-                status.pointee = .noDataNow
+        // One-shot convert(to:from:) returns paramErr on SRC (14.x).
+        // Streaming block API: feed the buffer once, then noDataNow —
+        // keeps converter state alive across chunks (endOfStream would
+        // flush it dead, inputRanDry status is expected here).
+        var err: NSError?
+        var fed = false
+        let status = conv.convert(to: out, error: &err) { _, st in
+            if fed {
+                st.pointee = .noDataNow
                 return nil
             }
-            provided = true
-            status.pointee = .haveData
+            fed = true
+            st.pointee = .haveData
             return buf
         }
-        if error != nil { return nil }
+        if status == .error || err != nil {
+            Self.dlog("convert fail err=\(err?.localizedDescription ?? "st=\(status.rawValue)")")
+            return nil
+        }
+        guard out.frameLength > 0 else {
+            Self.dlog("convert 0 frames in=\(buf.frameLength)")
+            return nil
+        }
         return out
     }
 
@@ -249,49 +314,75 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
     }
 
     /// Wrap a canonical PCM buffer in a CMSampleBuffer for the writer.
-    private func sampleBuffer(from buf: AVAudioPCMBuffer,
+    private func makePCMSampleBuffer(from buf: AVAudioPCMBuffer,
                               pts: CMTime) -> CMSampleBuffer? {
         if mixingFormatDesc == nil {
             var asbd = AudioStreamBasicDescription(
                 mSampleRate: 48000,
                 mFormatID: kAudioFormatLinearPCM,
                 mFormatFlags: kAudioFormatFlagIsFloat
-                    | kAudioFormatFlagIsPacked
-                    | kAudioFormatFlagIsNonInterleaved,
-                mBytesPerPacket: 4,
+                    | kAudioFormatFlagIsPacked,
+                mBytesPerPacket: 8,
                 mFramesPerPacket: 1,
-                mBytesPerFrame: 4,
+                mBytesPerFrame: 8,
                 mChannelsPerFrame: 2,
                 mBitsPerChannel: 32,
                 mReserved: 0)
+            var layout = AudioChannelLayout()
+            layout.mChannelLayoutTag = kAudioChannelLayoutTag_Stereo
             var desc: CMAudioFormatDescription?
-            CMAudioFormatDescriptionCreate(
+            let rc = CMAudioFormatDescriptionCreate(
                 allocator: kCFAllocatorDefault,
-                asbd: &asbd, layoutSize: 0, layout: nil,
+                asbd: &asbd,
+                layoutSize: MemoryLayout<AudioChannelLayout>.size,
+                layout: &layout,
                 magicCookieSize: 0, magicCookie: nil,
                 extensions: nil, formatDescriptionOut: &desc)
             mixingFormatDesc = desc
+            Self.dlog("mkpcm desc rc=\(rc)")
         }
-        guard let desc = mixingFormatDesc else { return nil }
+        guard let desc = mixingFormatDesc else {
+            Self.dlog("mkpcm desc nil")
+            return nil
+        }
 
         let frames = Int(buf.frameLength)
-        let bytesPerCh = frames * 4
+        guard let chData = buf.floatChannelData else {
+            Self.dlog("mkpcm no channel data")
+            return nil
+        }
+
+        // Interleaved stereo float32 in a plain CMBlockBuffer —
+        // per-sample size derives from the ASBD (bytesPerFrame=8).
+        let nCh = Int(buf.format.channelCount)
+        var interleaved = [Float](repeating: 0, count: frames * 2)
+        for ch in 0..<min(nCh, 2) {
+            let src = chData[ch]
+            for i in 0..<frames {
+                interleaved[i * 2 + ch] = src[i]
+            }
+        }
+        if nCh < 2 {
+            for i in 0..<frames { interleaved[i * 2 + 1] = interleaved[i * 2] }
+        }
+        let totalBytes = frames * 8
+
         var bb: CMBlockBuffer?
-        guard CMBlockBufferCreateWithMemoryBlock(
+        let bbRc = CMBlockBufferCreateWithMemoryBlock(
             allocator: kCFAllocatorDefault, memoryBlock: nil,
-            blockLength: bytesPerCh * 2,
+            blockLength: totalBytes,
             blockAllocator: kCFAllocatorDefault,
             customBlockSource: nil, offsetToData: 0,
-            dataLength: bytesPerCh * 2,
-            flags: 0, blockBufferOut: &bb) == noErr, let bb else { return nil }
-
-        for ch in 0..<2 {
-            if let d = buf.floatChannelData?[min(ch, Int(buf.format.channelCount) - 1)] {
-                CMBlockBufferReplaceDataBytes(
-                    with: d, blockBuffer: bb,
-                    offsetIntoDestination: ch * bytesPerCh,
-                    dataLength: bytesPerCh)
-            }
+            dataLength: totalBytes,
+            flags: 0, blockBufferOut: &bb)
+        guard bbRc == noErr, let bb else {
+            Self.dlog("mkpcm blockbuf rc=\(bbRc)")
+            return nil
+        }
+        interleaved.withUnsafeBytes { raw in
+            CMBlockBufferReplaceDataBytes(
+                with: raw.baseAddress!, blockBuffer: bb,
+                offsetIntoDestination: 0, dataLength: totalBytes)
         }
 
         var sb: CMSampleBuffer?
@@ -299,14 +390,18 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
             duration: CMTime(value: Int64(frames), timescale: 48000),
             presentationTimeStamp: pts,
             decodeTimeStamp: .invalid)
-        var sizes = [bytesPerCh, bytesPerCh]
-        CMSampleBufferCreateReady(
+        let sbRc = CMSampleBufferCreate(
             allocator: kCFAllocatorDefault,
-            dataBuffer: bb, formatDescription: desc,
+            dataBuffer: bb, dataReady: true,
+            makeDataReadyCallback: nil, refcon: nil,
+            formatDescription: desc,
             sampleCount: frames, sampleTimingEntryCount: 1,
             sampleTimingArray: &timing,
-            sampleSizeEntryCount: 2, sampleSizeArray: &sizes,
+            sampleSizeEntryCount: 0, sampleSizeArray: nil,
             sampleBufferOut: &sb)
+        if sb == nil {
+            Self.dlog("mkpcm sb rc=\(sbRc) frames=\(frames)")
+        }
         return sb
     }
 }

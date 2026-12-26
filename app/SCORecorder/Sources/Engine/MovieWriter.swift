@@ -32,7 +32,7 @@ final class MovieWriter {
     let bitrate: Int
 
     init(finalURL: URL, width: Int, height: Int, fps: Int32, bitrate: Int,
-         wantAudio: Bool, mic2: Bool) throws {
+         codec: String = "h264", wantAudio: Bool, mic2: Bool) throws {
         self.finalURL = finalURL
         self.width = width
         self.height = height
@@ -50,8 +50,10 @@ final class MovieWriter {
         }
         writer = w
 
+        let codecType: AVVideoCodecType =
+            codec == "hevc" ? .hevc : .h264
         let videoSettings: [String: Any] = [
-            AVVideoCodecKey: AVVideoCodecType.h264,
+            AVVideoCodecKey: codecType,
             AVVideoWidthKey: width,
             AVVideoHeightKey: height,
             AVVideoCompressionPropertiesKey: [
@@ -139,10 +141,16 @@ final class MovieWriter {
         }
     }
 
+    private var loggedWriterError = false
+
     func appendVideo(pixelBuffer: CVPixelBuffer, pts: CMTime) {
         let t = adjusted(pts)
         ensureStarted(at: t)
         guard let a = videoAdaptor, let i = videoInput, i.isReadyForMoreMediaData else {
+            if !loggedWriterError, let w = writer, w.status == .failed {
+                loggedWriterError = true
+                AudioEngine.dlog("writer FAILED: \(w.error?.localizedDescription ?? "?")")
+            }
             return
         }
         a.append(pixelBuffer, withPresentationTime: t)
@@ -186,14 +194,24 @@ final class MovieWriter {
 
     /// Finish container, rename `.part` → final. Returns final URL.
     func finalize() async throws -> URL {
-        videoInput?.markAsFinished()
-        audioInput?.markAsFinished()
-        mic2Input?.markAsFinished()
-        if let w = writer {
-            await w.finishWriting()
+        // markAsFinished throws an objc exception (uncatchable) when
+        // the writer is not in .writing — gate every call on status.
+        if writer?.status == .writing {
+            videoInput?.markAsFinished()
+            audioInput?.markAsFinished()
+            if let w = writer { await w.finishWriting() }
+        } else {
+            writer?.cancelWriting()
         }
-        if let mw = mic2Writer {
-            await mw.finishWriting()
+        if mic2Writer?.status == .writing {
+            mic2Input?.markAsFinished()
+            if let mw = mic2Writer { await mw.finishWriting() }
+        } else {
+            mic2Writer?.cancelWriting()
+        }
+        guard FileManager.default.fileExists(atPath: partURL.path) else {
+            throw WriterError.cannotCreate(
+                "no media written: \(partURL.path)")
         }
         try? FileManager.default.removeItem(at: finalURL)
         try FileManager.default.moveItem(at: partURL, to: finalURL)
