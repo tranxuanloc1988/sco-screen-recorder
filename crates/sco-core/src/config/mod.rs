@@ -3,9 +3,11 @@
 
 use std::path::PathBuf;
 
+pub mod profiles;
+
 /// Recording profile selection — resolved from `recording_profiles`
 /// table ported for macOS backends.
-#[derive(Clone, Debug)]
+#[derive(Clone, Copy, Debug)]
 pub struct Profile {
     pub name: &'static str,
     pub width: u32,
@@ -133,6 +135,8 @@ pub struct SessionConfig {
     pub audio_mic: Option<String>,
     /// System audio via ScreenCaptureKit — **macOS 13+ only**.
     pub audio_system: bool,
+    /// Render endpoint override — reserved; SCK captures the system mix.
+    pub audio_system_device: Option<String>,
     pub audio_mic_volume: f32,
     pub audio_system_volume: f32,
     /// Backup mic → separate `<stem>.mic2.m4a` (not mixed).

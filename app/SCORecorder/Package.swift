@@ -7,9 +7,16 @@ let package = Package(
     name: "SCORecorder",
     platforms: [.macOS(.v12_3)],
     targets: [
+        .target(
+            name: "CScoFFI",
+            path: "Sources/CScoFFI",
+            publicHeadersPath: "include"
+        ),
         .executableTarget(
             name: "SCORecorder",
+            dependencies: ["CScoFFI"],
             path: "Sources",
+            exclude: ["CScoFFI", "Info.plist"],
             linkerSettings: [
                 // Rust static engine, produced by cargo build
                 // --target x86_64-apple-darwin (see scripts/).
@@ -18,6 +25,6 @@ let package = Package(
                     "-lsco_ffi",
                 ])
             ]
-        )
+        ),
     ]
 )
