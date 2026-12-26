@@ -3,3 +3,6 @@ name = "sco-compositor"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+
+[dependencies]
+sco-core = { path = "../sco-core" }
