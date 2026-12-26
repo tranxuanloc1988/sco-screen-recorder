@@ -38,14 +38,15 @@ struct CameraPreviewView: View {
             if let img = preview.image {
                 Image(nsImage: img)
                     .resizable()
-                    .aspectRatio(contentMode: .fit)
+                    .aspectRatio(contentMode: .fill)
                     .scaleEffect(x: model.camMirror ? -1 : 1)
             } else {
                 ProgressView()
                     .controlSize(.small)
             }
         }
-        .frame(width: 320, height: 240)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .clipped()
 
         switch model.camShape {
         case 1:
@@ -64,7 +65,11 @@ struct CameraPreviewView: View {
     }
 }
 
-/// Floating preview panel — top-right of screen, draggable.
+/// Floating preview panel — borderless + transparent so the shape
+/// mask is real (circle = circle on screen, like the recorded
+/// overlay). `place(position:sizeFrac:on:)` pins it where the
+/// overlay lands in the output — during recording it IS the
+/// on-screen representation of the overlay.
 final class CameraPreviewPanelController {
     static let shared = CameraPreviewPanelController()
     let previewModel = CameraPreviewModel()
@@ -73,12 +78,14 @@ final class CameraPreviewPanelController {
     func show(model: RecordingViewModel) {
         if panel == nil {
             let p = NSPanel(
-                contentRect: NSRect(x: 0, y: 0, width: 340, height: 260),
-                styleMask: [.nonactivatingPanel, .titled, .closable],
+                contentRect: NSRect(x: 0, y: 0, width: 320, height: 240),
+                styleMask: [.nonactivatingPanel, .borderless],
                 backing: .buffered, defer: false)
-            p.title = "Camera"
             p.isFloatingPanel = true
             p.level = .floating
+            p.isOpaque = false
+            p.backgroundColor = .clear
+            p.hasShadow = false
             p.isMovableByWindowBackground = true
             p.collectionBehavior = [.canJoinAllSpaces]
             p.contentView = NSHostingView(
@@ -86,25 +93,38 @@ final class CameraPreviewPanelController {
                     preview: previewModel, model: model))
             if let f = NSScreen.main?.visibleFrame {
                 p.setFrameTopLeftPoint(NSPoint(
-                    x: f.maxX - 360, y: f.maxY - 40))
+                    x: f.maxX - 340, y: f.maxY - 20))
             }
-            // Closing the window hides it — the toggle stays the
-            // source of truth for the camera session itself.
-            p.delegate = PanelCloseDelegate.shared
             panel = p
         }
         panel?.orderFront(nil)
+    }
+
+    /// Pin the panel at the 9-grid position on `screen`, sized as a
+    /// fraction of the screen — mirrors Compositor.OverlaySpec.
+    /// Circle shape needs a square window; other shapes keep the
+    /// camera's 4:3 aspect.
+    func place(position: Int, sizeFrac: CGFloat, shape: Int = 0,
+               on screen: NSScreen? = NSScreen.main) {
+        guard let p = panel, let f = screen?.visibleFrame else { return }
+        let m: CGFloat = 20
+        let w = f.width * sizeFrac
+        let h = shape == 1 ? w : w * 3 / 4
+        let x: CGFloat = switch position % 3 {
+        case 0: f.minX + m
+        case 1: f.midX - w / 2
+        default: f.maxX - w - m
+        }
+        let y: CGFloat = switch position / 3 {
+        case 0: f.maxY - h - m
+        case 1: f.midY - h / 2
+        default: f.minY + m
+        }
+        p.setFrame(NSRect(x: x, y: y, width: w, height: h),
+                   display: true)
     }
 
     func hide() { panel?.orderOut(nil) }
     var isVisible: Bool { panel?.isVisible == true }
 }
 
-/// Hides instead of closes — panel is reused per session.
-private final class PanelCloseDelegate: NSObject, NSWindowDelegate {
-    static let shared = PanelCloseDelegate()
-    func windowShouldClose(_ sender: NSWindow) -> Bool {
-        sender.orderOut(nil)
-        return false
-    }
-}

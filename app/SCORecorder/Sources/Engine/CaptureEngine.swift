@@ -38,6 +38,13 @@ final class CaptureEngine: NSObject, SCStreamOutput, SCStreamDelegate {
         let content = try await SCShareableContent.excludingDesktopWindows(
             false, onScreenWindowsOnly: true)
 
+        // Our own windows (quick bar, camera preview, main window)
+        // must never appear in the recording — QuickRecorder parity.
+        let ownPID = ProcessInfo.processInfo.processIdentifier
+        let ownWindows = content.windows.filter {
+            $0.owningApplication?.processID == ownPID
+        }
+
         let filter: SCContentFilter
         var sourceRect: CGRect? = nil
         switch source {
@@ -45,7 +52,8 @@ final class CaptureEngine: NSObject, SCStreamOutput, SCStreamDelegate {
             guard let d = content.displays.first(where: {
                 $0.displayID == id
             }) else { throw CaptureError.sourceNotFound }
-            filter = SCContentFilter(display: d, excludingWindows: [])
+            filter = SCContentFilter(display: d,
+                                     excludingWindows: ownWindows)
         case .window(let id):
             guard let w = content.windows.first(where: {
                 $0.windowID == id
@@ -55,7 +63,8 @@ final class CaptureEngine: NSObject, SCStreamOutput, SCStreamDelegate {
             guard let d = content.displays.first(where: {
                 $0.displayID == id
             }) else { throw CaptureError.sourceNotFound }
-            filter = SCContentFilter(display: d, excludingWindows: [])
+            filter = SCContentFilter(display: d,
+                                     excludingWindows: ownWindows)
             sourceRect = rect
         }
 

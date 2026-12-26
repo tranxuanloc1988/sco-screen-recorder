@@ -24,6 +24,11 @@ struct SCORecorderApp: App {
 final class AppDelegate: NSObject, NSApplicationDelegate {
     weak var model: RecordingViewModel?
 
+    /// Quick bar + status item keep the app alive without the main
+    /// window — closing it must not quit the app.
+    func applicationShouldTerminateAfterLastWindowClosed(
+        _ sender: NSApplication) -> Bool { false }
+
     /// Headless smoke test: `--autotest <seconds>` records mic+camera
     /// then stops, writes /tmp/sco-autotest.json, exits.
     func applicationDidFinishLaunching(_ notification: Notification) {

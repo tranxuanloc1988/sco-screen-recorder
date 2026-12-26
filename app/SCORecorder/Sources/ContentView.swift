@@ -124,6 +124,8 @@ struct ContentView: View {
                         Text("\(Int(model.camSizePct))%")
                             .font(.caption).frame(width: 34)
                         Toggle("Mirror", isOn: $model.camMirror)
+                        Toggle("Preview", isOn: $model.camPreviewEnabled)
+                            .disabled(!model.camEnabled)
                             .disabled(!model.camEnabled)
                     }
                 }
@@ -139,6 +141,15 @@ struct ContentView: View {
                 Toggle("Cursor", isOn: $model.showCursor)
                 Stepper("Countdown \(model.countdownSecs)s",
                         value: $model.countdownSecs, in: 0...10)
+                Picker("Auto split", selection: $model.splitMinutes) {
+                    Text("Off").tag(0)
+                    Text("5 min").tag(5)
+                    Text("10 min").tag(10)
+                    Text("30 min").tag(30)
+                    Text("60 min").tag(60)
+                    Text("120 min").tag(120)
+                }.frame(width: 130)
+                .help("Finalize and start a new file every N minutes")
             }
 
             // Manual output overrides
@@ -236,6 +247,9 @@ struct ContentView: View {
             HStack {
                 RecordingControlsView()
                 Spacer()
+                Button("Save settings") {
+                    model.saveSettings()
+                }
                 Button("Quick bar") {
                     QuickActionPanelController.shared.toggle(model: model)
                 }

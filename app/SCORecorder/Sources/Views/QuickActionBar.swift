@@ -44,28 +44,28 @@ struct QuickActionBarView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            HStack(spacing: 2) {
+            HStack(spacing: 1) {
                 ForEach(visible) { a in
                     actionButton(a)
                 }
                 recordButton
                 manageButton
             }
-            .padding(.horizontal, 8)
-            .padding(.vertical, 6)
+            .padding(.horizontal, 4)
+            .padding(.vertical, 3)
 
             if managing { managePanel }
         }
         .background(
-            RoundedRectangle(cornerRadius: 14)
+            RoundedRectangle(cornerRadius: 9)
                 .fill(.regularMaterial)
                 .opacity(0.92)
         )
         .overlay(
-            RoundedRectangle(cornerRadius: 14)
+            RoundedRectangle(cornerRadius: 9)
                 .stroke(.white.opacity(0.12), lineWidth: 1)
         )
-        .clipShape(RoundedRectangle(cornerRadius: 14))
+        .clipShape(RoundedRectangle(cornerRadius: 9))
     }
 
     // MARK: Mode / toggle buttons
@@ -77,23 +77,19 @@ struct QuickActionBarView: View {
         Button {
             handle(a.id)
         } label: {
-            VStack(spacing: 3) {
-                Image(systemName: a.icon)
-                    .font(.system(size: 16))
-                Text(a.title)
-                    .font(.system(size: 9, weight: .medium))
-            }
-            .frame(width: 62, height: 48)
-            .foregroundStyle(disabled
-                ? AnyShapeStyle(.tertiary)
-                : active
-                    ? AnyShapeStyle(.white)
-                    : AnyShapeStyle(.primary))
-            .background(
-                RoundedRectangle(cornerRadius: 9)
-                    .fill(active
-                        ? Color.accentColor.opacity(0.85)
-                        : Color.clear))
+            Image(systemName: a.icon)
+                .font(.system(size: 11))
+                .frame(width: 28, height: 24)
+                .foregroundStyle(disabled
+                    ? AnyShapeStyle(.tertiary)
+                    : active
+                        ? AnyShapeStyle(.white)
+                        : AnyShapeStyle(.primary))
+                .background(
+                    RoundedRectangle(cornerRadius: 6)
+                        .fill(active
+                            ? Color.accentColor.opacity(0.85)
+                            : Color.clear))
         }
         .buttonStyle(.plain)
         .disabled(disabled)
@@ -142,18 +138,21 @@ struct QuickActionBarView: View {
         Button {
             model.canStop ? model.stop() : model.start()
         } label: {
-            VStack(spacing: 3) {
+            HStack(spacing: 3) {
                 Image(systemName: model.canStop
                       ? "stop.fill" : "record.circle")
-                    .font(.system(size: 18))
+                    .font(.system(size: 11))
                     .foregroundStyle(model.canStop ? .white : .red)
-                Text(model.canStop ? "Stop" : elapsed)
-                    .font(.system(size: 9, weight: .medium))
-                    .foregroundStyle(.primary)
+                if model.state != .idle {
+                    Text(model.elapsedText)
+                         .font(.system(size: 9, weight: .medium)
+                            .monospacedDigit())
+                }
             }
-            .frame(width: 62, height: 48)
+            .frame(height: 24)
+            .padding(.horizontal, 5)
             .background(
-                RoundedRectangle(cornerRadius: 9)
+                RoundedRectangle(cornerRadius: 6)
                     .fill(model.canStop
                         ? Color.red.opacity(0.85) : Color.clear))
         }
@@ -162,13 +161,11 @@ struct QuickActionBarView: View {
         .help(model.canStop ? "Stop recording" : "Start recording")
     }
 
-    private var elapsed: String { model.elapsedText == "00:00" ? "Rec" : model.elapsedText }
-
     private var manageButton: some View {
         Button { managing.toggle() } label: {
             Image(systemName: "gearshape.fill")
-                .font(.system(size: 14))
-                .frame(width: 30, height: 48)
+                .font(.system(size: 10))
+                .frame(width: 20, height: 24)
                 .foregroundStyle(managing ? Color.accentColor : .secondary)
         }
         .buttonStyle(.plain)
@@ -232,11 +229,24 @@ final class QuickActionPanelController {
                 rootView: QuickActionBarView(model: model))
             p.contentView = host
             p.setContentSize(host.fittingSize)
-            if let screen = NSScreen.main {
+            // Restore the dragged position; default = bottom-center.
+            if let s = UserDefaults.standard
+                .string(forKey: "qa.origin"), !s.isEmpty {
+                p.setFrameOrigin(NSPointFromString(s))
+            } else if let screen = NSScreen.main {
                 let f = screen.visibleFrame
                 p.setFrameOrigin(NSPoint(
-                    x: f.midX - p.frame.width / 2,
-                    y: f.minY + f.height * 0.18))
+                    x: f.minX + 20,
+                    y: f.minY + 50))
+            }
+            NotificationCenter.default.addObserver(
+                forName: NSWindow.didMoveNotification,
+                object: p, queue: .main) { note in
+                if let w = note.object as? NSWindow {
+                    UserDefaults.standard.set(
+                        NSStringFromPoint(w.frame.origin),
+                        forKey: "qa.origin")
+                }
             }
             panel = p
         }

@@ -1,4 +1,5 @@
 import CScoFFI
+import CoreImage
 import CoreMedia
 import Foundation
 
@@ -81,6 +82,9 @@ final class RecorderEngine {
     private var countdownTimer: Timer?
     /// Preview session adopted at record start (V3 warm handoff).
     var warmCamera: CameraEngine?
+    /// Forwarded camera frames — keeps the preview panel live while
+    /// recording (QuickRecorder parity: preview stays on screen).
+    var cameraFrameSink: ((CIImage) -> Void)?
 
     /// Events hop to the caller's queue (main thread for the VM).
     var onEvent: (([String: Any]) -> Void)?
@@ -182,6 +186,9 @@ final class RecorderEngine {
             try cam.start(deviceId: camId.isEmpty ? nil : camId,
                           warm: warmCamera)
             cam.onError = { [weak self] e in self?.fail(e) }
+            cam.onFrame = { [weak self] img in
+                self?.cameraFrameSink?(img)
+            }
             camera = cam
         }
 

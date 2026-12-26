@@ -1,3 +1,4 @@
+import AppKit
 import CScoFFI
 import Combine
 import Foundation
@@ -52,13 +53,31 @@ final class RecordingViewModel: ObservableObject {
     @Published var selectedCam: String?
     @Published var camEnabled = false {
         didSet {
-            if camEnabled { startCamPreview() }
+            if camEnabled { if camPreviewEnabled { startCamPreview() } }
             else { stopCamPreview() }
         }
     }
+    /// Floating preview panel on/off — independent of the camera
+    /// overlay in the recording. Off = camera still records, no panel.
+    @Published var camPreviewEnabled = true {
+        didSet {
+            if camPreviewEnabled {
+                if camEnabled && state == .idle && previewCam == nil {
+                    startCamPreview()
+                }
+            } else {
+                CameraPreviewPanelController.shared.hide()
+                if state == .idle { stopCamPreview() }
+            }
+        }
+    }
     @Published var camMirror = false
-    @Published var camShape = 0  // 0 rect, 1 circle, 2 rounded
-    @Published var camSizePct: Double = 25
+    @Published var camShape = 0 {  // 0 rect, 1 circle, 2 rounded
+        didSet { placePreviewIfVisible() }
+    }
+    @Published var camSizePct: Double = 25 {
+        didSet { placePreviewIfVisible() }
+    }
     @Published var profile = "auto"
     @Published var profileNames: [String] = ["auto"]
     @Published var countdownSecs: Int = 0
@@ -72,8 +91,13 @@ final class RecordingViewModel: ObservableObject {
     @Published var resolution = "Source"
     @Published var fps = 0                // 0 = profile default
     @Published var bitrateMbps: Double = 0 // 0 = profile default
-    @Published var camPosition = 8        // 0..8 grid, 8 = bottom-right
+    @Published var camPosition = 8 {      // 0..8 grid, 8 = bottom-right
+        didSet { placePreviewIfVisible() }
+    }
     @Published var mic2Volume: Float = 1.0
+    /// Auto-split: finalize + restart a new segment every N minutes.
+    /// 0 = off.
+    @Published var splitMinutes = 0
     @Published private(set) var statsText = ""
     @Published private(set) var history: [String] = []
 
@@ -86,11 +110,120 @@ final class RecordingViewModel: ObservableObject {
     private var engine: RecorderEngine?
     private var tickTimer: Timer?
     private var previewCam: CameraEngine?
+    /// Quick bar visibility snapshot — hidden while recording, restored on stop.
+    private var quickBarWasVisible = false
+    /// Main window miniaturized at record start — restored on stop.
+    private var mainWindowWasMini = false
+
+    /// Preview panel mirrors the overlay position — keep it in sync
+    /// when the user changes position/size (idle or mid-recording).
+    private func placePreviewIfVisible() {
+        guard camEnabled,
+              CameraPreviewPanelController.shared.isVisible else { return }
+        CameraPreviewPanelController.shared.place(
+            position: camPosition,
+            sizeFrac: CGFloat(camSizePct / 100),
+            shape: camShape)
+    }
 
     init() {
         loadProfiles()
         history = UserDefaults.standard
             .stringArray(forKey: "rec.history") ?? []
+        loadSettings()
+    }
+
+    /// Persisted settings — Save button in the main window writes
+    /// these; init restores them.
+    func saveSettings() {
+        let d: [String: Any] = [
+            "sourceKind": sourceKind.rawValue,
+            "selectedDisplayID": Int(selectedDisplayID ?? 0),
+            "selectedWindowID": Int(selectedWindowID ?? 0),
+            "region": [regionX, regionY, regionW, regionH],
+            "selectedMic": selectedMic ?? "",
+            "selectedMic2": selectedMic2 ?? "",
+            "micEnabled": micEnabled,
+            "mic2Enabled": mic2Enabled,
+            "systemAudioEnabled": systemAudioEnabled,
+            "micVolume": micVolume,
+            "systemVolume": systemVolume,
+            "mic2Volume": mic2Volume,
+            "selectedCam": selectedCam ?? "",
+            "camEnabled": camEnabled,
+            "camPreviewEnabled": camPreviewEnabled,
+            "camMirror": camMirror,
+            "camShape": camShape,
+            "camSizePct": camSizePct,
+            "camPosition": camPosition,
+            "profile": profile,
+            "countdownSecs": countdownSecs,
+            "showCursor": showCursor,
+            "headerPath": headerPath,
+            "footerPath": footerPath,
+            "brandingOverlay": brandingOverlay,
+            "codec": codec,
+            "resolution": resolution,
+            "fps": fps,
+            "bitrateMbps": bitrateMbps,
+            "splitMinutes": splitMinutes,
+            "outputURL": outputURL.path,
+        ]
+        UserDefaults.standard.set(d, forKey: "rec.settings")
+        statusLine = "Settings saved"
+    }
+
+    private func loadSettings() {
+        guard let d = UserDefaults.standard
+            .dictionary(forKey: "rec.settings") else { return }
+        if let s = d["sourceKind"] as? String,
+           let k = SourceKind(rawValue: s) { sourceKind = k }
+        if let v = d["selectedDisplayID"] as? Int, v > 0 {
+            selectedDisplayID = UInt32(v)
+        }
+        if let v = d["selectedWindowID"] as? Int, v > 0 {
+            selectedWindowID = UInt32(v)
+        }
+        if let r = d["region"] as? [Double], r.count == 4 {
+            regionX = r[0]; regionY = r[1]
+            regionW = r[2]; regionH = r[3]
+        }
+        if let s = d["selectedMic"] as? String, !s.isEmpty {
+            selectedMic = s
+        }
+        if let s = d["selectedMic2"] as? String, !s.isEmpty {
+            selectedMic2 = s
+        }
+        micEnabled = d["micEnabled"] as? Bool ?? false
+        mic2Enabled = d["mic2Enabled"] as? Bool ?? false
+        systemAudioEnabled = d["systemAudioEnabled"] as? Bool ?? false
+        if let v = d["micVolume"] as? Float { micVolume = v }
+        if let v = d["systemVolume"] as? Float { systemVolume = v }
+        if let v = d["mic2Volume"] as? Float { mic2Volume = v }
+        if let s = d["selectedCam"] as? String, !s.isEmpty {
+            selectedCam = s
+        }
+        camMirror = d["camMirror"] as? Bool ?? false
+        camPreviewEnabled = d["camPreviewEnabled"] as? Bool ?? true
+        camShape = d["camShape"] as? Int ?? 0
+        camSizePct = d["camSizePct"] as? Double ?? 25
+        camPosition = d["camPosition"] as? Int ?? 8
+        if let s = d["profile"] as? String { profile = s }
+        countdownSecs = d["countdownSecs"] as? Int ?? 0
+        showCursor = d["showCursor"] as? Bool ?? true
+        headerPath = d["headerPath"] as? String ?? ""
+        footerPath = d["footerPath"] as? String ?? ""
+        brandingOverlay = d["brandingOverlay"] as? Bool ?? false
+        if let s = d["codec"] as? String { codec = s }
+        if let s = d["resolution"] as? String { resolution = s }
+        fps = d["fps"] as? Int ?? 0
+        bitrateMbps = d["bitrateMbps"] as? Double ?? 0
+        splitMinutes = d["splitMinutes"] as? Int ?? 0
+        if let s = d["outputURL"] as? String, !s.isEmpty {
+            outputURL = URL(fileURLWithPath: s)
+        }
+        // Camera last — didSet boots the preview session.
+        camEnabled = d["camEnabled"] as? Bool ?? false
     }
 
     private func loadProfiles() {
@@ -191,10 +324,36 @@ final class RecordingViewModel: ObservableObject {
 
         let e = RecorderEngine()
         // Warm handoff — preview session keeps the USB negotiate out
-        // of the record path; panel hides while recording.
+        // of the record path. Panel stays visible (our own windows are
+        // excluded from capture) and snaps to the overlay position so
+        // it previews exactly where the cam lands in the output.
         e.warmCamera = previewCam
         previewCam = nil
-        CameraPreviewPanelController.shared.hide()
+        e.cameraFrameSink = { [weak self] img in
+            guard self?.camPreviewEnabled == true else { return }
+            CameraPreviewPanelController.shared
+                .previewModel.publish(img)
+        }
+        if camEnabled && camPreviewEnabled {
+            let ctl = CameraPreviewPanelController.shared
+            ctl.show(model: self)
+            ctl.place(position: camPosition,
+                      sizeFrac: CGFloat(camSizePct / 100),
+                      shape: camShape)
+        } else {
+            CameraPreviewPanelController.shared.hide()
+        }
+        // Quick bar is redundant while recording (status item shows
+        // the timer + stop) — hide it, restore on stop.
+        quickBarWasVisible =
+            QuickActionPanelController.shared.isVisible
+        QuickActionPanelController.shared.hide()
+        // Main window miniaturizes to the Dock while recording.
+        if let w = NSApp.windows.first(where: {
+            !($0 is NSPanel) && $0.isVisible
+        }) {
+            w.miniaturize(nil)
+        }
         e.onEvent = { [weak self] ev in
             guard let self else { return }
             let t = ev["type"] as? String ?? ""
@@ -229,8 +388,21 @@ final class RecordingViewModel: ObservableObject {
     func pause() { engine?.pause() }
     func resume() { engine?.resume() }
 
-    func stop() {
-        statusLine = "Finalizing…"
+    func stop() { stopInternal(autoRestart: false) }
+
+    /// Auto-split boundary — finalize the current file then start
+    /// the next segment immediately. Skips the UI restore and camera
+    /// preview re-open; the next segment keeps the record-time UI.
+    private func splitNow() {
+        statusLine = "Splitting segment…"
+        stopInternal(autoRestart: true)
+    }
+
+    private var autoRestarting = false
+
+    private func stopInternal(autoRestart: Bool) {
+        autoRestarting = autoRestart
+        statusLine = autoRestart ? "Splitting segment…" : "Finalizing…"
         engine?.stop { [weak self] err in
             Task { @MainActor in
                 if let err {
@@ -240,9 +412,26 @@ final class RecordingViewModel: ObservableObject {
                 self?.engine?.free()
                 self?.engine = nil
                 self?.stopTick()
+                if autoRestart {
+                    self?.autoRestarting = false
+                    self?.start()
+                    return
+                }
+                if self?.quickBarWasVisible == true {
+                    QuickActionPanelController.shared.show(model: self!)
+                }
+                self?.quickBarWasVisible = false
+                if let w = NSApp.windows.first(where: {
+                    !($0 is NSPanel)
+                }) {
+                    if w.isMiniaturized { w.deminiaturize(nil) }
+                    NSApp.activate(ignoringOtherApps: true)
+                    w.makeKeyAndOrderFront(nil)
+                }
                 // Recorder stopped the adopted session — re-open the
                 // preview if the camera is still enabled.
                 if self?.camEnabled == true,
+                   self?.camPreviewEnabled == true,
                    self?.previewCam == nil {
                     self?.startCamPreview()
                 }
@@ -272,7 +461,11 @@ final class RecordingViewModel: ObservableObject {
                         .previewModel.publish($0)
                 }
                 previewCam = eng
-                CameraPreviewPanelController.shared.show(model: self)
+                let ctl = CameraPreviewPanelController.shared
+                ctl.show(model: self)
+                ctl.place(position: camPosition,
+                          sizeFrac: CGFloat(camSizePct / 100),
+                          shape: camShape)
             } catch {
                 lastError = error.localizedDescription
                 camEnabled = false
@@ -346,6 +539,12 @@ final class RecordingViewModel: ObservableObject {
                 let s = ms / 1000
                 vm.elapsedText = String(
                     format: "%02d:%02d", s / 60, s % 60)
+                if vm.splitMinutes > 0,
+                   vm.state == .recording,
+                   !vm.autoRestarting,
+                   ms >= vm.splitMinutes * 60_000 {
+                    vm.splitNow()
+                }
                 if let st = obj?["stats"] as? [String: Any] {
                     let enc = st["encoded_frames"] as? Int ?? 0
                     let drop = st["dropped_frames"] as? Int ?? 0

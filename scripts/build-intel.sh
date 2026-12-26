@@ -35,6 +35,9 @@ rm -rf "$BUNDLE"
 mkdir -p "$BUNDLE/Contents/MacOS" "$BUNDLE/Contents/Resources"
 cp "$EXE" "$BUNDLE/Contents/MacOS/$BINARY"
 cp "$ROOT/app/SCORecorder/Sources/Info.plist" "$BUNDLE/Contents/Info.plist"
+if [ -d "$ROOT/app/SCORecorder/Sources/Resources" ]; then
+    cp -R "$ROOT/app/SCORecorder/Sources/Resources/"* "$BUNDLE/Contents/Resources/" 2>/dev/null || true
+fi
 
 # 4. Sign (ad-hoc for dev; sign.sh re-signs Developer ID for release)
 codesign --sign "$IDENT" --force --timestamp=none "$BUNDLE"

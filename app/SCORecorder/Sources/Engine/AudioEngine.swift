@@ -195,22 +195,18 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
 
     // MARK: - PCM helpers
 
-    /// Decode a CMSampleBuffer's block into an AVAudioPCMBuffer in the
-    /// buffer's own declared format.
+    /// Decode a CMSampleBuffer into a deinterleaved float32
+    /// AVAudioPCMBuffer. Uses GetAudioBufferListWithRetainedBlockBuffer
+    /// so the REAL channel layout drives the copy — the delivered
+    /// block may be interleaved even when the ASBD says otherwise
+    /// (observed: R channel = NaN garbage, L = LRLR → crackle).
     private func pcmBuffer(from sb: CMSampleBuffer) -> AVAudioPCMBuffer? {
         guard let fmtDesc = CMSampleBufferGetFormatDescription(sb),
-              let asbd = CMAudioFormatDescriptionGetStreamBasicDescription(fmtDesc),
-              let bb = CMSampleBufferGetDataBuffer(sb)
+              let asbd = CMAudioFormatDescriptionGetStreamBasicDescription(fmtDesc)
         else { return nil }
-
-        // Rebuild a canonical AVAudioFormat — ASBD-wrapped formats
-        // carry no channel layout and AVAudioConverter rejects them
-        // (paramErr -50). We only accept float32 deinterleaved here;
-        // mic output is forced to that via audioSettings.
         let a = asbd.pointee
         guard a.mFormatID == kAudioFormatLinearPCM,
               a.mFormatFlags & kAudioFormatFlagIsFloat != 0,
-              a.mFormatFlags & kAudioFormatFlagIsNonInterleaved != 0,
               let format = AVAudioFormat(
                   commonFormat: .pcmFormatFloat32,
                   sampleRate: a.mSampleRate,
@@ -220,27 +216,63 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
             Self.dlog("pcmBuffer unsupported fmt flags=\(a.mFormatFlags) id=\(a.mFormatID)")
             return nil
         }
-
+        let nCh = Int(a.mChannelsPerFrame)
         let frames = AVAudioFrameCount(CMSampleBufferGetNumSamples(sb))
         guard let buf = AVAudioPCMBuffer(
             pcmFormat: format, frameCapacity: frames) else { return nil }
         buf.frameLength = frames
 
-        var size = 0
-        var data: UnsafeMutablePointer<CChar>?
-        guard CMBlockBufferGetDataPointer(
-            bb, atOffset: 0, lengthAtOffsetOut: nil,
-            totalLengthOut: &size, dataPointerOut: &data) == noErr,
-            let src = data else { return nil }
+        // Fetch the real AudioBufferList (two-call sizing idiom).
+        var sizeNeeded = 0
+        CMSampleBufferGetAudioBufferListWithRetainedBlockBuffer(
+            sb, bufferListSizeNeededOut: &sizeNeeded,
+            bufferListOut: nil, bufferListSize: 0,
+            blockBufferAllocator: nil, blockBufferMemoryAllocator: nil,
+            flags: 0, blockBufferOut: nil)
+        guard sizeNeeded > 0 else {
+            Self.dlog("pcmBuffer abl size 0")
+            return nil
+        }
+        let raw = UnsafeMutableRawPointer.allocate(
+            byteCount: sizeNeeded,
+            alignment: MemoryLayout<AudioBufferList>.alignment)
+        defer { raw.deallocate() }
+        let abl = raw.assumingMemoryBound(to: AudioBufferList.self)
+        var bb: CMBlockBuffer?
+        let rc = CMSampleBufferGetAudioBufferListWithRetainedBlockBuffer(
+            sb, bufferListSizeNeededOut: nil,
+            bufferListOut: abl, bufferListSize: sizeNeeded,
+            blockBufferAllocator: kCFAllocatorDefault,
+            blockBufferMemoryAllocator: kCFAllocatorDefault,
+            flags: CMBlockBufferFlags(
+                kCMSampleBufferFlag_AudioBufferList_Assure16ByteAlignment),
+            blockBufferOut: &bb)
+        guard rc == noErr else {
+            Self.dlog("pcmBuffer abl rc=\(rc)")
+            return nil
+        }
+        let bufs = UnsafeMutableAudioBufferListPointer(abl)
+        guard let dst = buf.floatChannelData else { return nil }
+        let nf = Int(frames)
 
-        let abl = UnsafeMutableAudioBufferListPointer(
-            buf.mutableAudioBufferList)
-        var offset = 0
-        for ab in abl {
-            let n = min(Int(ab.mDataByteSize), size - offset)
-            guard n > 0 else { break }
-            memcpy(ab.mData, src + offset, n)
-            offset += n
+        if bufs.count == nCh {
+            // Deinterleaved planes — straight per-channel copy.
+            for ch in 0..<nCh {
+                let n = min(Int(bufs[ch].mDataByteSize) / 4, nf)
+                memcpy(dst[ch], bufs[ch].mData, n * 4)
+            }
+        } else if bufs.count == 1,
+                  Int(bufs[0].mNumberChannels) == nCh {
+            // Interleaved — deinterleave manually.
+            let src = bufs[0].mData!.assumingMemoryBound(to: Float.self)
+            for ch in 0..<nCh {
+                for i in 0..<nf {
+                    dst[ch][i] = src[i * nCh + ch]
+                }
+            }
+        } else {
+            Self.dlog("pcmBuffer layout bufs=\(bufs.count) ch=\(nCh)")
+            return nil
         }
         return buf
     }
@@ -359,13 +391,24 @@ final class AudioEngine: NSObject, AVCaptureAudioDataOutputSampleBufferDelegate 
         for ch in 0..<min(nCh, 2) {
             let src = chData[ch]
             for i in 0..<frames {
-                interleaved[i * 2 + ch] = src[i]
+                interleaved[i * 2 + ch] = max(-1, min(1, src[i]))
             }
         }
         if nCh < 2 {
             for i in 0..<frames { interleaved[i * 2 + 1] = interleaved[i * 2] }
         }
         let totalBytes = frames * 8
+        // Debug dump — raw program mix, /tmp/sco-mix.f32.
+        interleaved.withUnsafeBytes { raw in
+            let u = URL(fileURLWithPath: "/tmp/sco-mix.f32")
+            if let h = try? FileHandle(forWritingTo: u) {
+                h.seekToEndOfFile()
+                h.write(Data(raw))
+                try? h.close()
+            } else {
+                try? Data(raw).write(to: u)
+            }
+        }
 
         var bb: CMBlockBuffer?
         let bbRc = CMBlockBufferCreateWithMemoryBlock(
