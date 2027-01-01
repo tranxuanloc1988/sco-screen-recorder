@@ -3,7 +3,7 @@ name = "capture-audio"
 version = "0.1.0"
 edition = "2021"
 description = "WASAPI audio capture — mic (eCapture) + system loopback (eRender), session-clock pts"
-license = "proprietary"
+license = "MIT"
 
 [dependencies]
 sco-log = { path = "../sco-log" }

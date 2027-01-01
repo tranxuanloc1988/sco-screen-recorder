@@ -3,7 +3,7 @@ name = "hardware-probe"
 version = "0.1.0"
 edition = "2021"
 description = "Hardware capability detection + verified encode benchmarks for SCO V3"
-license = "proprietary"
+license = "MIT"
 
 [lib]
 name = "hwprobe"
