@@ -1,0 +1,5 @@
+# Keep cargo build cache off the (slow, external) project drive and out of
+# the repo. Change this path per machine if needed — it's this dev box's
+# SSD. Requires no env var because cargo reads this file automatically.
+[build]
+target-dir = "C:/Users/locnd/cargo-target/sco-v3"

@@ -1,0 +1,17 @@
+[package]
+name = "hardware-probe"
+version = "0.1.0"
+edition = "2021"
+description = "Hardware capability detection + verified encode benchmarks for SCO V3"
+license = "proprietary"
+
+[lib]
+name = "hwprobe"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hw-probe"
+path = "src/bin/hw-probe.rs"
+
+[dependencies]
+windows.workspace = true

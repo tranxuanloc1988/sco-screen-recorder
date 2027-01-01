@@ -1,0 +1,22 @@
+--- cycle 0 ---
+state=COMPLETED capture_status=OK duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+combo=gdi+cpu+swmft gpu= vram_mb=0 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=cpu-buffer
+slots sched=225 attempts=226 missed=0 | captured=226 capture_fail=0
+drops pool=0 queue=0 total=0 | encoded_in=226 mp4_samples=226 dup_frames=0
+queue_hwm=2 gpu_pool_hwm=0 wgc_no_change=0 wgc_stale=0
+rec_wall_ms=15039 media_dur_ms=15066 duration_error_ms=27 gate<=max(2xint,100ms)
+wall_s=15.19 actual_capture_fps=15.03 mp4_duration_s=15.12
+encoder_init_ms=133 finalize_ms=9 output_bytes=2112515
+capture_ms p50=43 p95=55 p99=60 avg=43.3 max=64 n=226
+composite_ms p50=7 p95=9 p99=11 avg=7.0 max=13 n=226
+encode_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=226
+readback_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.5 peak=7.2 | ws_mb avg=102 peak=113 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=558 | threads_peak=31
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\bm_p1_540p15.mp4
+gdi_handles session-start baseline=0

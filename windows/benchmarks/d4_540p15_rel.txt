@@ -1,0 +1,14 @@
+--- cycle 0 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=226 dropped=0 written=226 queue_hwm=1
+wall_s=17.64 actual_capture_fps=12.81 mp4_duration_s=15.07 mp4_samples=226
+encoder_init_ms=165 finalize_ms=1194 output_bytes=985314
+capture_ms p50=46 p95=65 p99=68 avg=48.6 max=73 n=226
+composite_ms p50=8 p95=14 p99=15 avg=8.8 max=15 n=226
+encode_ms p50=0 p95=1 p99=2 avg=0.5 max=2 n=226
+cpu% avg=4.6 peak=7.8 | ws_mb avg=93 peak=107 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=4 | proc_handles_peak=540 | threads_peak=31
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d4_540p15_rel.mp4
+gdi_handles session-start baseline=0

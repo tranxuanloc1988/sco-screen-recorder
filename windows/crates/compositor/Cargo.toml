@@ -1,0 +1,9 @@
+[package]
+name = "compositor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+frame-pool = { path = "../frame-pool" }
+# Branding image decode (PNG/JPEG/WebP) — session-level, once per file.
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }

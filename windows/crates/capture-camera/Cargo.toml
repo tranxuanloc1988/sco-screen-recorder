@@ -1,0 +1,10 @@
+[package]
+name = "capture-camera"
+version = "0.1.0"
+edition = "2021"
+description = "MediaFoundation webcam capture (F3) — IMFSourceReader RGB32, latest-frame feed"
+license = "proprietary"
+
+[dependencies]
+sco-log = { path = "../sco-log" }
+windows.workspace = true

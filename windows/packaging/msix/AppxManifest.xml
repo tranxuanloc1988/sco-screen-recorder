@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AppxManifest.xml — SCO Screen Recorder V3 (MSIX / Microsoft Store)
+
+  Desktop-bridge FULL-TRUST package around the plain Win32 binaries
+  (recorder-gui.exe entry point; recorder-cli.exe ships alongside).
+  Staged layout mirrors scripts/package-alpha.ps1: exe's at package
+  root + assets\ branding dir, plus Assets\ Store logo PNGs.
+
+  IDENTITY: reserved Microsoft Store identity from Partner Center
+  → Product identity (see docs/STORE_PUBLISH.md):
+    Name                = SCOVN.SCOScreenRecorder
+    Publisher           = CN=B6258A94-9AA5-489A-A2E5-F5A10EE7D65B
+    PublisherDisplayName= SCOVN
+    Package Family Name = SCOVN.SCOScreenRecorder_wf9y04jrv51hr
+    Store ID            = 9NN9B9NK78C3
+  Name + Publisher MUST match the reserved values exactly — Partner
+  Center rejects mismatched packages. For LOCAL sideload test only,
+  the dev cert subject must equal the Publisher CN above (the
+  package-msix.ps1 -SelfSign flow creates it automatically); the
+  real Store submission is re-signed by Microsoft, no cert needed.
+
+  MinVersion 10.0.19041.0: app uses SetWindowDisplayAffinity with
+  WDA_EXCLUDEFROMCAPTURE (Windows 10 2004+) and WGC capture.
+-->
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         IgnorableNamespaces="uap rescap">
+
+  <Identity Name="SCOVN.SCOScreenRecorder"
+            Publisher="CN=B6258A94-9AA5-489A-A2E5-F5A10EE7D65B"
+            Version="1.1.0.0"
+            ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>SCO Screen Recorder V3</DisplayName>
+    <PublisherDisplayName>SCOVN</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop"
+                        MinVersion="10.0.19041.0"
+                        MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+
+  <Applications>
+    <Application Id="SCOScreenRecorderV3"
+                 Executable="recorder-gui.exe"
+                 EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="SCO Screen Recorder V3"
+                          Description="Native screen recorder — monitor/window/region capture with mic, system audio and webcam overlay. No external runtime."
+                          Square150x150Logo="Assets\Square150x150Logo.png"
+                          Square44x44Logo="Assets\Square44x44Logo.png"
+                          BackgroundColor="transparent">
+        <uap:DefaultTile Square310x310Logo="Assets\Square310x310Logo.png"
+                         Wide310x150Logo="Assets\Wide310x150Logo.png" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <!-- Full-trust Win32 process: required for WGC (winrt) capture,
+         WASAPI mic/loopback, WH_MOUSE_LL hook, global hotkeys,
+         SetWindowDisplayAffinity and tray usage. -->
+    <rescap:Capability Name="runFullTrust" />
+    <!-- Device access declarations — correct + harmless for a
+         full-trust desktop app; documented for certification.
+         (mic/cam are DeviceCapability, not uap:Capability.) -->
+    <DeviceCapability Name="microphone" />
+    <DeviceCapability Name="webcam" />
+  </Capabilities>
+</Package>

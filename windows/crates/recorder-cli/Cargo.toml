@@ -1,0 +1,18 @@
+[package]
+name = "recorder-cli"
+version = "1.1.0"
+edition = "2021"
+
+[[bin]]
+name = "recorder-cli"
+path = "src/main.rs"
+
+[dependencies]
+sco-log = { path = "../sco-log" }
+recorder-core = { path = "../recorder-core" }
+media-encoder = { path = "../media-encoder" }
+recording-profiles = { path = "../recording-profiles" }
+capture-screen = { path = "../capture-screen" }
+capture-audio = { path = "../capture-audio" }
+capture-camera = { path = "../capture-camera" }
+hardware-probe = { path = "../hardware-probe" }

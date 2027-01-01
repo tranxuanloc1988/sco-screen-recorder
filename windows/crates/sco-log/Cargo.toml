@@ -1,0 +1,8 @@
+[package]
+name = "sco-log"
+version = "0.1.0"
+edition = "2021"
+description = "Persistent rolling file logger for the SCO V3 recorder (post-mortem evidence on windows-subsystem builds where stderr is lost)"
+
+[dependencies]
+windows = { workspace = true }

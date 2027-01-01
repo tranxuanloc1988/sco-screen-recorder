@@ -1,0 +1,8 @@
+[package]
+name = "compositor-d3d11"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+d3d11-core = { path = "../d3d11-core" }
+windows = { workspace = true }

@@ -1,0 +1,55 @@
+=== SCO hardware-probe ===
+fingerprint: Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz|Intel(R) UHD Graphics 630:8086+Microsoft Basic Render Driver:1414|2|3
+cpu      : Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz (6 physical / 12 logical)
+simd     : SSE2 SSSE3 SSE4.1 SSE4.2 AVX AVX2
+ram      : 20254 MB total / 2943 MB avail
+gpu[0]   : Intel(R) UHD Graphics 630 | vram 128 MB | vendor 0x8086
+gpu[1]   : Microsoft Basic Render Driver | vram 0 MB | vendor 0x1414 | WARP/software
+d3d11    : 0xb000
+wgc      : supported=true
+encoders (all):
+  - Intel® Quick Sync Video H.264 Encoder MF
+  - H264 Encoder MF
+  - Intel® Quick Sync Video H.264 Encoder MF
+encoders (hardware):
+  - Intel® Quick Sync Video H.264 Encoder MF
+  - Intel® Quick Sync Video H.264 Encoder MF
+gdi grab : 37.52 ms/frame (primary screen)
+quick probe: 351 ms
+encode bench (completed-throughput methodology):
+  960x540@15 hw    OK
+    encoder    : Intel® Quick Sync Video H.264 Encoder MF [hw]
+    init 354 ms | writesample total 8 ms (avg 0.27 max 1 ms) | finalize 158 ms | total 576 ms
+    frames 30/30 | nominal 2.00s | file 122 KB | 3750.0 completed-fps | cpu 7% | peak 136 MB
+  960x540@15 sw    OK
+    encoder    : <unidentified MFT sw clsid=?>
+    init 58 ms | writesample total 47 ms (avg 1.57 max 2 ms) | finalize 19 ms | total 138 ms
+    frames 30/30 | nominal 2.00s | file 7 KB | 638.3 completed-fps | cpu 36% | peak 136 MB
+  1280x720@20 hw   OK
+    encoder    : Intel® Quick Sync Video H.264 Encoder MF [hw]
+    init 210 ms | writesample total 49 ms (avg 1.23 max 3 ms) | finalize 219 ms | total 530 ms
+    frames 40/40 | nominal 2.00s | file 225 KB | 816.3 completed-fps | cpu 8% | peak 233 MB
+  1280x720@20 sw   OK
+    encoder    : <unidentified MFT sw clsid=?>
+    init 16 ms | writesample total 140 ms (avg 3.50 max 5 ms) | finalize 5 ms | total 192 ms
+    frames 40/40 | nominal 2.00s | file 15 KB | 285.7 completed-fps | cpu 38% | peak 233 MB
+  1280x720@30 hw   OK
+    encoder    : Intel® Quick Sync Video H.264 Encoder MF [hw]
+    init 209 ms | writesample total 98 ms (avg 1.63 max 6 ms) | finalize 299 ms | total 676 ms
+    frames 60/60 | nominal 2.00s | file 337 KB | 612.2 completed-fps | cpu 9% | peak 296 MB
+  1280x720@30 sw   OK
+    encoder    : <unidentified MFT sw clsid=?>
+    init 12 ms | writesample total 210 ms (avg 3.50 max 6 ms) | finalize 5 ms | total 267 ms
+    frames 60/60 | nominal 2.00s | file 22 KB | 285.7 completed-fps | cpu 51% | peak 296 MB
+  1920x1080@30 hw  OK
+    encoder    : Intel® Quick Sync Video H.264 Encoder MF [hw]
+    init 234 ms | writesample total 378 ms (avg 6.30 max 12 ms) | finalize 381 ms | total 1057 ms
+    frames 60/60 | nominal 2.00s | file 759 KB | 158.7 completed-fps | cpu 14% | peak 458 MB
+  1920x1080@30 sw  OK
+    encoder    : <unidentified MFT sw clsid=?>
+    init 10 ms | writesample total 550 ms (avg 9.17 max 16 ms) | finalize 15 ms | total 627 ms
+    frames 60/60 | nominal 2.00s | file 32 KB | 109.1 completed-fps | cpu 46% | peak 458 MB
+frame source: synthetic BGRA32 top-down, one reused buffer,
+  ~64px row mutated per frame (low content variability).
+  color conversion: none | gpu readback: n/a (synthetic)
+  gpu video-encode usage: not measured (PDH pending)

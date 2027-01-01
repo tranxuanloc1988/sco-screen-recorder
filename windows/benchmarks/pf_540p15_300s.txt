@@ -1,0 +1,17 @@
+--- cycle 0 ---
+state=COMPLETED capture_status=OK duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+slots sched=4500 attempts=4501 missed=0 | captured=4501 capture_fail=0
+drops pool=0 queue=0 total=0 | encoded_in=4501 mp4_samples=4501 dup_frames=0
+queue_hwm=1
+rec_wall_ms=300035 media_dur_ms=300066 duration_error_ms=31 gate<=max(2xint,100ms)
+wall_s=302.92 actual_capture_fps=15.00 mp4_duration_s=300.11
+encoder_init_ms=168 finalize_ms=2 output_bytes=15837813
+capture_ms p50=42 p95=67 p99=78 avg=44.3 max=120 n=4501
+composite_ms p50=7 p95=14 p99=23 avg=7.8 max=92 n=4501
+encode_ms p50=1 p95=2 p99=3 avg=0.7 max=29 n=4501
+cpu% avg=4.9 peak=9.4 | ws_mb avg=101 peak=114 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=4 | proc_handles_peak=541 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\pf_540p15_300s.mp4
+gdi_handles session-start baseline=0

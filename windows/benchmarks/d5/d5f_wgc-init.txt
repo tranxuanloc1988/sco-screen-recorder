@@ -1,0 +1,22 @@
+--- cycle 0 ---
+state=ERROR capture_status=DEGRADED duration_gate=FAIL error=WGC session init failure (injected)
+monitor=? id= primary=false rect=0x0@(0,0) profile=wgc-gpu-hw-720p20
+encoder=? verified_hw=None
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=n/a
+slots sched=0 attempts=0 missed=0 | captured=0 capture_fail=0
+drops pool=0 queue=0 total=0 | encoded_in=0 mp4_samples=0 dup_frames=0
+queue_hwm=0 gpu_pool_hwm=0 wgc_no_change=0 wgc_stale=0
+rec_wall_ms=0 media_dur_ms=0 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=0.13 actual_capture_fps=0.00 mp4_duration_s=0.00
+encoder_init_ms=0 finalize_ms=0 output_bytes=0
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+encode_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+readback_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=1.8 peak=1.8 | ws_mb avg=32 peak=34 | private_peak_mb=14
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=381 | threads_peak=11
+output=
+gdi_handles session-start baseline=0

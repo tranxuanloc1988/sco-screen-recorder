@@ -1,0 +1,9 @@
+[package]
+name = "capture-wgc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+d3d11-core = { path = "../d3d11-core" }
+capture-screen = { path = "../capture-screen" }
+windows = { workspace = true }

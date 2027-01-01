@@ -1,0 +1,8 @@
+[package]
+name = "spike-win32"
+version = "0.1.0"
+edition = "2021"
+description = "D2 GUI spike: pure Win32 native GUI (no GPU renderer)"
+
+[dependencies]
+windows.workspace = true

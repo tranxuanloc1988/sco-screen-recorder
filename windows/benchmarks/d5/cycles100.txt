@@ -1,0 +1,2101 @@
+--- cycle 0 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=9 total=9 | encoded_in=31 mp4_samples=40 dup_frames=9
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.37 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=360 finalize_ms=48 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=4 n=31
+encode_ms p50=7 p95=15 p99=15 avg=19.5 max=378 n=31
+readback_ms p50=5 p95=9 p99=9 avg=5.5 max=14 n=31
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.1 peak=8.2 | ws_mb avg=160 peak=186 | private_peak_mb=226
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=591 | threads_peak=20
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0000.mp4
+--- cycle 1 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=27
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.06
+encoder_init_ms=259 finalize_ms=11 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=13 p99=17 avg=17.5 max=359 n=34
+readback_ms p50=4 p95=9 p99=9 avg=5.0 max=10 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.6 peak=6.5 | ws_mb avg=196 peak=217 | private_peak_mb=241
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=597 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0001.mp4
+--- cycle 2 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=9 total=9 | encoded_in=31 mp4_samples=41 dup_frames=10
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=22
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.41 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=451 finalize_ms=59 output_bytes=328405
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=2 avg=0.2 max=2 n=31
+encode_ms p50=6 p95=17 p99=17 avg=16.9 max=310 n=31
+readback_ms p50=5 p95=8 p99=9 avg=5.3 max=14 n=31
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=3.9 peak=9.1 | ws_mb avg=204 peak=221 | private_peak_mb=241
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=606 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0002.mp4
+--- cycle 3 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=29
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=272 finalize_ms=11 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=8 p95=13 p99=18 avg=17.3 max=327 n=34
+readback_ms p50=5 p95=10 p99=11 avg=5.7 max=13 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=6.8 | ws_mb avg=204 peak=222 | private_peak_mb=236
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=613 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0003.mp4
+--- cycle 4 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=32
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=274 finalize_ms=36 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=15 p99=18 avg=17.2 max=336 n=34
+readback_ms p50=5 p95=9 p99=10 avg=5.4 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=7.3 | ws_mb avg=205 peak=223 | private_peak_mb=237
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=620 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0004.mp4
+--- cycle 5 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=9 total=9 | encoded_in=31 mp4_samples=40 dup_frames=9
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=22
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=270 finalize_ms=10 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=3 avg=0.2 max=3 n=31
+encode_ms p50=9 p95=18 p99=19 avg=24.6 max=478 n=31
+readback_ms p50=6 p95=13 p99=14 avg=7.0 max=14 n=31
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.7 peak=9.9 | ws_mb avg=207 peak=224 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=628 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0005.mp4
+--- cycle 6 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=40 dup_frames=5
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=29
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=261 finalize_ms=51 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=35
+encode_ms p50=8 p95=15 p99=16 avg=17.0 max=310 n=35
+readback_ms p50=6 p95=9 p99=9 avg=5.9 max=13 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=7.5 | ws_mb avg=207 peak=226 | private_peak_mb=237
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=635 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0006.mp4
+--- cycle 7 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=39 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=2 wgc_stale=27
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.02 mp4_duration_s=2.03
+encoder_init_ms=265 finalize_ms=11 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=39
+composite_ms p50=0 p95=0 p99=2 avg=0.2 max=3 n=33
+encode_ms p50=7 p95=12 p99=12 avg=17.3 max=334 n=33
+readback_ms p50=5 p95=8 p99=9 avg=5.6 max=10 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=7.5 | ws_mb avg=208 peak=226 | private_peak_mb=238
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=644 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0007.mp4
+--- cycle 8 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=264 finalize_ms=20 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=14 p99=15 avg=16.4 max=332 n=34
+readback_ms p50=5 p95=9 p99=12 avg=5.4 max=13 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.6 peak=6.8 | ws_mb avg=210 peak=226 | private_peak_mb=238
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=651 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0008.mp4
+--- cycle 9 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.34 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=313 finalize_ms=18 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=33
+encode_ms p50=7 p95=12 p99=12 avg=17.3 max=326 n=33
+readback_ms p50=5 p95=9 p99=10 avg=5.5 max=10 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=8.0 | ws_mb avg=210 peak=226 | private_peak_mb=238
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=658 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0009.mp4
+--- cycle 10 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=259 finalize_ms=15 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=13 p99=14 avg=17.9 max=351 n=34
+readback_ms p50=5 p95=9 p99=10 avg=5.7 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.3 peak=6.8 | ws_mb avg=210 peak=226 | private_peak_mb=237
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=663 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0010.mp4
+--- cycle 11 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=41 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.22 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=267 finalize_ms=19 output_bytes=328406
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=3 n=34
+encode_ms p50=6 p95=15 p99=19 avg=16.2 max=322 n=34
+readback_ms p50=4 p95=10 p99=11 avg=5.3 max=13 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.2 peak=6.5 | ws_mb avg=208 peak=226 | private_peak_mb=238
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=672 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0011.mp4
+--- cycle 12 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=335 finalize_ms=13 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=33
+encode_ms p50=7 p95=16 p99=16 avg=17.7 max=340 n=33
+readback_ms p50=5 p95=9 p99=10 avg=5.8 max=15 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.7 peak=7.1 | ws_mb avg=208 peak=229 | private_peak_mb=238
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=681 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0012.mp4
+--- cycle 13 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=40 dup_frames=5
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=23
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=260 finalize_ms=20 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=2 avg=0.2 max=3 n=35
+encode_ms p50=8 p95=14 p99=16 avg=16.7 max=307 n=35
+readback_ms p50=6 p95=9 p99=10 avg=5.8 max=11 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.9 peak=7.3 | ws_mb avg=209 peak=229 | private_peak_mb=238
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=688 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0013.mp4
+--- cycle 14 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=9 total=9 | encoded_in=31 mp4_samples=40 dup_frames=9
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.25 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=349 finalize_ms=17 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=31
+encode_ms p50=8 p95=15 p99=16 avg=22.0 max=423 n=31
+readback_ms p50=6 p95=8 p99=9 avg=6.5 max=14 n=31
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.8 peak=7.1 | ws_mb avg=211 peak=229 | private_peak_mb=238
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=695 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0014.mp4
+--- cycle 15 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=34
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=292 finalize_ms=45 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=33
+encode_ms p50=7 p95=13 p99=14 avg=17.5 max=343 n=33
+readback_ms p50=5 p95=6 p99=8 avg=5.4 max=10 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=6.8 | ws_mb avg=211 peak=229 | private_peak_mb=238
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=702 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0015.mp4
+--- cycle 16 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=40 dup_frames=5
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=259 finalize_ms=15 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=3 n=35
+encode_ms p50=6 p95=11 p99=15 avg=16.0 max=320 n=35
+readback_ms p50=4 p95=8 p99=9 avg=5.2 max=13 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.6 peak=6.2 | ws_mb avg=210 peak=229 | private_peak_mb=239
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=709 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0016.mp4
+--- cycle 17 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=299 finalize_ms=21 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=33
+encode_ms p50=8 p95=13 p99=13 avg=19.0 max=350 n=33
+readback_ms p50=6 p95=10 p99=12 avg=6.8 max=12 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=6.4 | ws_mb avg=209 peak=229 | private_peak_mb=239
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=716 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0017.mp4
+--- cycle 18 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=8 total=8 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=27
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.29 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=348 finalize_ms=19 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=3 n=32
+encode_ms p50=7 p95=12 p99=16 avg=19.5 max=373 n=32
+readback_ms p50=5 p95=8 p99=9 avg=5.9 max=15 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=6.1 peak=9.3 | ws_mb avg=212 peak=231 | private_peak_mb=239
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=723 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0018.mp4
+--- cycle 19 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=33
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=273 finalize_ms=30 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=17 p99=24 avg=17.2 max=310 n=34
+readback_ms p50=5 p95=8 p99=11 avg=6.0 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.1 peak=7.3 | ws_mb avg=212 peak=231 | private_peak_mb=242
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=730 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0019.mp4
+--- cycle 20 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=29
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.29 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=264 finalize_ms=33 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=34
+encode_ms p50=8 p95=12 p99=16 avg=18.1 max=344 n=34
+readback_ms p50=6 p95=8 p99=10 avg=6.2 max=14 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.1 peak=7.3 | ws_mb avg=212 peak=231 | private_peak_mb=239
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=737 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0020.mp4
+--- cycle 21 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=10 total=10 | encoded_in=30 mp4_samples=40 dup_frames=10
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=33
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.35 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=416 finalize_ms=15 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=3 n=30
+encode_ms p50=7 p95=14 p99=17 avg=20.2 max=368 n=30
+readback_ms p50=5 p95=9 p99=11 avg=6.0 max=15 n=30
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.3 peak=9.1 | ws_mb avg=212 peak=231 | private_peak_mb=242
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=744 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0021.mp4
+--- cycle 22 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=284 finalize_ms=15 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=33
+encode_ms p50=7 p95=13 p99=14 avg=18.5 max=363 n=33
+readback_ms p50=5 p95=11 p99=11 avg=5.8 max=12 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.1 peak=8.4 | ws_mb avg=212 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=751 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0022.mp4
+--- cycle 23 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=27
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.31 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=314 finalize_ms=66 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=3 n=33
+encode_ms p50=8 p95=12 p99=18 avg=18.7 max=332 n=33
+readback_ms p50=6 p95=10 p99=11 avg=6.3 max=11 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.7 peak=6.5 | ws_mb avg=213 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=758 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0023.mp4
+--- cycle 24 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=29
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.32 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=325 finalize_ms=65 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=33
+encode_ms p50=8 p95=15 p99=17 avg=17.8 max=323 n=33
+readback_ms p50=5 p95=10 p99=10 avg=6.1 max=11 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=7.6 | ws_mb avg=212 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=765 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0024.mp4
+--- cycle 25 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=40 dup_frames=5
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=259 finalize_ms=53 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=35
+encode_ms p50=8 p95=13 p99=14 avg=16.5 max=308 n=35
+readback_ms p50=5 p95=8 p99=10 avg=5.8 max=10 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.5 peak=6.8 | ws_mb avg=215 peak=231 | private_peak_mb=239
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=768 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0025.mp4
+--- cycle 26 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=40 dup_frames=5
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=29
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.37 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=266 finalize_ms=127 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=1 avg=0.1 max=2 n=35
+encode_ms p50=8 p95=13 p99=14 avg=16.5 max=298 n=35
+readback_ms p50=5 p95=10 p99=10 avg=6.0 max=10 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=6.2 | ws_mb avg=218 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=779 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0026.mp4
+--- cycle 27 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.45 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=254 finalize_ms=82 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=14 p99=16 avg=17.0 max=334 n=34
+readback_ms p50=4 p95=9 p99=11 avg=5.3 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=3.7 peak=7.0 | ws_mb avg=216 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=786 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0027.mp4
+--- cycle 28 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=40 dup_frames=5
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.35 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=254 finalize_ms=124 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=35
+encode_ms p50=7 p95=10 p99=15 avg=15.7 max=309 n=35
+readback_ms p50=5 p95=8 p99=8 avg=5.4 max=9 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=3.6 peak=6.5 | ws_mb avg=213 peak=231 | private_peak_mb=241
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=801 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0028.mp4
+--- cycle 29 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=32
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.25 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=268 finalize_ms=16 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=2 avg=0.2 max=4 n=33
+encode_ms p50=7 p95=16 p99=20 avg=19.9 max=388 n=33
+readback_ms p50=5 p95=10 p99=13 avg=6.2 max=18 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=9.0 | ws_mb avg=212 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=800 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0029.mp4
+--- cycle 30 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=272 finalize_ms=13 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=34
+encode_ms p50=6 p95=15 p99=15 avg=16.7 max=325 n=34
+readback_ms p50=5 p95=11 p99=11 avg=5.6 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.9 peak=7.8 | ws_mb avg=216 peak=231 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=807 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0030.mp4
+--- cycle 31 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=34
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=274 finalize_ms=63 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=1 n=34
+encode_ms p50=6 p95=15 p99=17 avg=16.3 max=315 n=34
+readback_ms p50=5 p95=7 p99=7 avg=5.4 max=14 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.6 peak=7.0 | ws_mb avg=216 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=810 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0031.mp4
+--- cycle 32 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=260 finalize_ms=15 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=12 p99=14 avg=17.1 max=332 n=34
+readback_ms p50=5 p95=8 p99=8 avg=5.3 max=11 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=6.8 | ws_mb avg=217 peak=231 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=817 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0032.mp4
+--- cycle 33 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=41 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=25
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=276 finalize_ms=18 output_bytes=328406
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=13 p99=14 avg=16.2 max=331 n=34
+readback_ms p50=4 p95=8 p99=10 avg=5.0 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.1 peak=6.8 | ws_mb avg=217 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=826 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0033.mp4
+--- cycle 34 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=298 finalize_ms=46 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=4 n=34
+encode_ms p50=8 p95=13 p99=16 avg=16.9 max=322 n=34
+readback_ms p50=5 p95=8 p99=8 avg=5.7 max=15 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=7.0 | ws_mb avg=218 peak=231 | private_peak_mb=240
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=835 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0034.mp4
+--- cycle 35 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=10 total=10 | encoded_in=30 mp4_samples=40 dup_frames=10
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=263 finalize_ms=18 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=1 avg=0.3 max=8 n=30
+encode_ms p50=8 p95=18 p99=21 avg=26.9 max=548 n=30
+readback_ms p50=6 p95=10 p99=11 avg=6.1 max=11 n=30
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.9 peak=7.2 | ws_mb avg=220 peak=236 | private_peak_mb=247
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=838 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0035.mp4
+--- cycle 36 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=8 total=8 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=34
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=319 finalize_ms=23 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=2 avg=0.2 max=2 n=32
+encode_ms p50=7 p95=13 p99=16 avg=20.3 max=401 n=32
+readback_ms p50=5 p95=9 p99=10 avg=5.9 max=10 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.4 peak=8.4 | ws_mb avg=216 peak=236 | private_peak_mb=243
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=845 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0036.mp4
+--- cycle 37 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=8 total=8 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=35
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.21 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=347 finalize_ms=19 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=1 n=32
+encode_ms p50=7 p95=13 p99=17 avg=18.3 max=352 n=32
+readback_ms p50=5 p95=9 p99=10 avg=5.6 max=14 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.6 peak=7.4 | ws_mb avg=219 peak=236 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=852 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0037.mp4
+--- cycle 38 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=40 dup_frames=5
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=24
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=256 finalize_ms=44 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=3 n=35
+encode_ms p50=8 p95=13 p99=14 avg=16.6 max=317 n=35
+readback_ms p50=5 p95=9 p99=10 avg=5.9 max=11 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.7 peak=7.1 | ws_mb avg=222 peak=236 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=857 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0038.mp4
+--- cycle 39 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=34
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=267 finalize_ms=13 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=3 n=34
+encode_ms p50=7 p95=19 p99=22 avg=17.9 max=331 n=34
+readback_ms p50=5 p95=12 p99=17 avg=6.5 max=20 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.7 peak=7.3 | ws_mb avg=217 peak=236 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=866 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0039.mp4
+--- cycle 40 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=39 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=2 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.02 mp4_duration_s=2.05
+encoder_init_ms=306 finalize_ms=12 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=39
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=32
+encode_ms p50=7 p95=13 p99=17 avg=18.1 max=343 n=32
+readback_ms p50=5 p95=9 p99=12 avg=5.8 max=15 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.2 peak=7.7 | ws_mb avg=220 peak=236 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=873 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0040.mp4
+--- cycle 41 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.31 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=269 finalize_ms=28 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=13 p99=14 avg=17.1 max=330 n=34
+readback_ms p50=5 p95=8 p99=8 avg=5.6 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=7.2 | ws_mb avg=221 peak=236 | private_peak_mb=247
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=880 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0041.mp4
+--- cycle 42 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=23
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.02
+encoder_init_ms=264 finalize_ms=27 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=18 p99=20 avg=18.0 max=342 n=34
+readback_ms p50=5 p95=10 p99=12 avg=6.0 max=15 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=7.2 | ws_mb avg=220 peak=236 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=887 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0042.mp4
+--- cycle 43 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=9 total=9 | encoded_in=31 mp4_samples=40 dup_frames=9
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=27
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.41 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=391 finalize_ms=15 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=4 n=31
+encode_ms p50=7 p95=16 p99=17 avg=19.6 max=352 n=31
+readback_ms p50=5 p95=11 p99=13 avg=6.3 max=15 n=31
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.1 peak=8.5 | ws_mb avg=220 peak=239 | private_peak_mb=247
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=894 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0043.mp4
+--- cycle 44 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=40 dup_frames=5
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.25 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=270 finalize_ms=19 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=35
+encode_ms p50=7 p95=15 p99=16 avg=16.2 max=299 n=35
+readback_ms p50=5 p95=10 p99=13 avg=5.9 max=14 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.2 peak=7.0 | ws_mb avg=217 peak=239 | private_peak_mb=247
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=901 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0044.mp4
+--- cycle 45 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.22 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=272 finalize_ms=20 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=3 avg=0.2 max=3 n=34
+encode_ms p50=7 p95=15 p99=18 avg=17.5 max=320 n=34
+readback_ms p50=5 p95=9 p99=9 avg=6.2 max=16 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=6.8 | ws_mb avg=219 peak=239 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=908 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0045.mp4
+--- cycle 46 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=38
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.28 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=267 finalize_ms=47 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=15 p99=16 avg=18.5 max=367 n=34
+readback_ms p50=5 p95=10 p99=11 avg=5.8 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=7.6 | ws_mb avg=217 peak=239 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=915 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0046.mp4
+--- cycle 47 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=277 finalize_ms=36 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=2 avg=0.1 max=2 n=34
+encode_ms p50=8 p95=14 p99=15 avg=19.1 max=354 n=34
+readback_ms p50=6 p95=10 p99=10 avg=6.4 max=11 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.8 peak=6.6 | ws_mb avg=221 peak=239 | private_peak_mb=244
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=922 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0047.mp4
+--- cycle 48 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=34
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=320 finalize_ms=10 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=33
+encode_ms p50=7 p95=18 p99=25 avg=19.5 max=363 n=33
+readback_ms p50=6 p95=10 p99=14 avg=6.6 max=23 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.2 peak=7.5 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=929 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0048.mp4
+--- cycle 49 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=27
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=260 finalize_ms=17 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=1 n=34
+encode_ms p50=6 p95=15 p99=24 avg=17.6 max=330 n=34
+readback_ms p50=5 p95=10 p99=10 avg=6.0 max=21 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.8 peak=6.6 | ws_mb avg=223 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=936 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0049.mp4
+--- cycle 50 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=41 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=24
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=260 finalize_ms=36 output_bytes=328405
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=1 n=34
+encode_ms p50=6 p95=13 p99=18 avg=17.4 max=334 n=34
+readback_ms p50=5 p95=9 p99=10 avg=5.8 max=11 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.8 peak=7.3 | ws_mb avg=218 peak=239 | private_peak_mb=248
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=945 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0050.mp4
+--- cycle 51 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=35 mp4_samples=41 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.22 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=269 finalize_ms=18 output_bytes=328405
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=2 avg=0.2 max=4 n=35
+encode_ms p50=7 p95=12 p99=14 avg=16.0 max=310 n=35
+readback_ms p50=5 p95=9 p99=9 avg=5.3 max=12 n=35
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.9 peak=7.5 | ws_mb avg=221 peak=239 | private_peak_mb=248
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=950 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0051.mp4
+--- cycle 52 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=41 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=260 finalize_ms=25 output_bytes=328406
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=16 p99=16 avg=18.9 max=372 n=34
+readback_ms p50=5 p95=11 p99=11 avg=6.1 max=13 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.2 peak=8.5 | ws_mb avg=220 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=957 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0052.mp4
+--- cycle 53 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=8 total=8 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=291 finalize_ms=28 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=2 p99=2 avg=0.2 max=3 n=32
+encode_ms p50=7 p95=15 p99=16 avg=20.6 max=393 n=32
+readback_ms p50=5 p95=11 p99=12 avg=6.2 max=13 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.3 peak=7.0 | ws_mb avg=218 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=966 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0053.mp4
+--- cycle 54 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=302 finalize_ms=17 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=33
+encode_ms p50=8 p95=12 p99=16 avg=18.5 max=350 n=33
+readback_ms p50=6 p95=8 p99=9 avg=5.9 max=10 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.9 peak=7.0 | ws_mb avg=220 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=972 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0054.mp4
+--- cycle 55 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=32
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=288 finalize_ms=37 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=33
+encode_ms p50=7 p95=13 p99=16 avg=18.4 max=366 n=33
+readback_ms p50=4 p95=10 p99=10 avg=5.4 max=15 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.9 peak=7.9 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=978 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0055.mp4
+--- cycle 56 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=8 total=8 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=346 finalize_ms=18 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=32
+encode_ms p50=9 p95=13 p99=16 avg=20.0 max=357 n=32
+readback_ms p50=6 p95=9 p99=9 avg=6.7 max=11 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.2 peak=8.8 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=984 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0056.mp4
+--- cycle 57 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=22
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.30 actual_capture_fps=19.51 mp4_duration_s=2.02
+encoder_init_ms=278 finalize_ms=64 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=15 p99=16 avg=17.6 max=339 n=34
+readback_ms p50=5 p95=11 p99=12 avg=5.9 max=13 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.8 peak=7.7 | ws_mb avg=223 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=990 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0057.mp4
+--- cycle 58 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=41 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=21
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.30 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=257 finalize_ms=22 output_bytes=328406
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=4 n=34
+encode_ms p50=7 p95=18 p99=19 avg=18.8 max=367 n=34
+readback_ms p50=5 p95=12 p99=12 avg=6.0 max=17 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.5 peak=8.3 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=996 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0058.mp4
+--- cycle 59 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=38 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=3 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=18.53 mp4_duration_s=2.03
+encoder_init_ms=258 finalize_ms=22 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=38
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=32
+encode_ms p50=8 p95=13 p99=16 avg=18.4 max=329 n=32
+readback_ms p50=5 p95=9 p99=10 avg=5.9 max=12 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.9 peak=6.2 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1002 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0059.mp4
+--- cycle 60 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=39 capture_fail=0
+drops pool=0 queue=5 total=5 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=2 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.25 actual_capture_fps=19.02 mp4_duration_s=2.04
+encoder_init_ms=254 finalize_ms=10 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=39
+composite_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=34
+encode_ms p50=8 p95=13 p99=16 avg=16.8 max=318 n=34
+readback_ms p50=5 p95=8 p99=8 avg=5.6 max=14 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.2 peak=6.2 | ws_mb avg=219 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1010 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0060.mp4
+--- cycle 61 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=312 finalize_ms=18 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=2 avg=0.2 max=3 n=33
+encode_ms p50=6 p95=12 p99=14 avg=16.6 max=324 n=33
+readback_ms p50=5 p95=9 p99=9 avg=5.2 max=10 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.7 peak=6.5 | ws_mb avg=222 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1014 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0061.mp4
+--- cycle 62 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=32
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.25 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=287 finalize_ms=31 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=1 avg=0.1 max=2 n=33
+encode_ms p50=7 p95=13 p99=22 avg=19.3 max=379 n=33
+readback_ms p50=5 p95=10 p99=10 avg=6.0 max=12 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.6 peak=6.8 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1020 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0062.mp4
+--- cycle 63 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=9 total=9 | encoded_in=31 mp4_samples=40 dup_frames=9
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=24
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.06
+encoder_init_ms=307 finalize_ms=16 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=31
+encode_ms p50=9 p95=15 p99=17 avg=23.9 max=456 n=31
+readback_ms p50=7 p95=9 p99=10 avg=6.8 max=12 n=31
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=6.2 peak=10.5 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1026 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0063.mp4
+--- cycle 64 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=22
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=265 finalize_ms=27 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=2 avg=0.2 max=2 n=33
+encode_ms p50=6 p95=12 p99=15 avg=17.7 max=371 n=33
+readback_ms p50=5 p95=7 p99=7 avg=5.0 max=11 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.5 peak=6.6 | ws_mb avg=218 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1032 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0064.mp4
+--- cycle 65 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=8 total=8 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=29
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.06
+encoder_init_ms=257 finalize_ms=56 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=32
+encode_ms p50=7 p95=13 p99=13 avg=22.0 max=471 n=32
+readback_ms p50=4 p95=9 p99=10 avg=5.5 max=11 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=6.3 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1038 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0065.mp4
+--- cycle 66 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=41 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=280 finalize_ms=39 output_bytes=328405
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=11 p99=16 avg=16.1 max=315 n=34
+readback_ms p50=5 p95=8 p99=9 avg=5.3 max=9 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.1 peak=7.4 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1044 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0066.mp4
+--- cycle 67 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=33
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.29 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=260 finalize_ms=29 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=34
+encode_ms p50=7 p95=13 p99=14 avg=17.9 max=350 n=34
+readback_ms p50=5 p95=10 p99=10 avg=5.6 max=11 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=7.2 | ws_mb avg=223 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1048 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0067.mp4
+--- cycle 68 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=31
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=261 finalize_ms=27 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=14 p99=14 avg=17.1 max=340 n=34
+readback_ms p50=5 p95=8 p99=8 avg=5.3 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=6.8 | ws_mb avg=220 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1056 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0068.mp4
+--- cycle 69 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=21
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.30 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=278 finalize_ms=22 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=13 p99=14 avg=16.0 max=313 n=34
+readback_ms p50=5 p95=10 p99=10 avg=5.4 max=11 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=3.7 peak=7.0 | ws_mb avg=220 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1062 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0069.mp4
+--- cycle 70 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=13 total=13 | encoded_in=27 mp4_samples=40 dup_frames=13
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=545 finalize_ms=25 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=3 n=27
+encode_ms p50=8 p95=15 p99=17 avg=22.2 max=382 n=27
+readback_ms p50=5 p95=9 p99=10 avg=6.1 max=16 n=27
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.4 peak=8.3 | ws_mb avg=223 peak=239 | private_peak_mb=253
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1067 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0070.mp4
+--- cycle 71 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=19
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=277 finalize_ms=22 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=15 p99=16 avg=17.3 max=334 n=34
+readback_ms p50=5 p95=9 p99=12 avg=5.8 max=13 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.7 peak=6.8 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1073 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0071.mp4
+--- cycle 72 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=41 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=21
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=282 finalize_ms=51 output_bytes=328406
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=1 avg=0.1 max=2 n=34
+encode_ms p50=7 p95=15 p99=18 avg=17.1 max=325 n=34
+readback_ms p50=5 p95=10 p99=12 avg=5.8 max=13 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.6 peak=7.8 | ws_mb avg=223 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1077 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0072.mp4
+--- cycle 73 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=36 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=29 mp4_samples=40 dup_frames=11
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=5 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=17.56 mp4_duration_s=2.03
+encoder_init_ms=318 finalize_ms=38 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=36
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=29
+encode_ms p50=8 p95=14 p99=17 avg=20.2 max=350 n=29
+readback_ms p50=6 p95=8 p99=10 avg=6.1 max=12 n=29
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=7.4 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1085 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0073.mp4
+--- cycle 74 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.05
+encoder_init_ms=278 finalize_ms=27 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=2 avg=0.2 max=4 n=33
+encode_ms p50=8 p95=14 p99=15 avg=19.2 max=354 n=33
+readback_ms p50=6 p95=11 p99=11 avg=6.5 max=14 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.7 peak=7.0 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1091 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0074.mp4
+--- cycle 75 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=291 finalize_ms=17 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=2 avg=0.1 max=2 n=34
+encode_ms p50=6 p95=11 p99=12 avg=16.1 max=314 n=34
+readback_ms p50=5 p95=8 p99=9 avg=5.2 max=11 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.2 peak=7.3 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1096 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0075.mp4
+--- cycle 76 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=24
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=277 finalize_ms=53 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=34
+encode_ms p50=8 p95=16 p99=16 avg=17.8 max=329 n=34
+readback_ms p50=5 p95=8 p99=8 avg=5.5 max=10 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.0 peak=6.8 | ws_mb avg=219 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1103 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0076.mp4
+--- cycle 77 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=10 total=10 | encoded_in=30 mp4_samples=40 dup_frames=10
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=24
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=377 finalize_ms=22 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=30
+encode_ms p50=7 p95=14 p99=17 avg=21.4 max=403 n=30
+readback_ms p50=5 p95=9 p99=10 avg=6.0 max=12 n=30
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.5 peak=9.8 | ws_mb avg=222 peak=239 | private_peak_mb=248
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1109 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0077.mp4
+--- cycle 78 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=8 total=8 | encoded_in=32 mp4_samples=40 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=24
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=337 finalize_ms=26 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=2 n=32
+encode_ms p50=7 p95=14 p99=17 avg=19.2 max=359 n=32
+readback_ms p50=5 p95=10 p99=10 avg=5.8 max=12 n=32
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.4 peak=8.0 | ws_mb avg=223 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1117 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0078.mp4
+--- cycle 79 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=41 dup_frames=8
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=18
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=284 finalize_ms=21 output_bytes=328405
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=33
+encode_ms p50=8 p95=14 p99=18 avg=19.5 max=366 n=33
+readback_ms p50=6 p95=11 p99=11 avg=6.5 max=11 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.3 peak=8.6 | ws_mb avg=223 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1123 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0079.mp4
+--- cycle 80 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=34 mp4_samples=40 dup_frames=6
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=18
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=270 finalize_ms=12 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=5 n=34
+encode_ms p50=7 p95=13 p99=15 avg=17.2 max=353 n=34
+readback_ms p50=5 p95=6 p99=8 avg=5.3 max=12 n=34
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.2 peak=7.8 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1130 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0080.mp4
+--- cycle 81 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=25
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.25 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=318 finalize_ms=16 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=33
+encode_ms p50=5 p95=12 p99=14 avg=16.1 max=324 n=33
+readback_ms p50=4 p95=9 p99=10 avg=5.1 max=10 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.4 peak=7.2 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1136 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0081.mp4
+--- cycle 82 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=33 mp4_samples=40 dup_frames=7
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=28
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.04
+encoder_init_ms=286 finalize_ms=16 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=1 avg=0.1 max=2 n=33
+encode_ms p50=7 p95=12 p99=14 avg=18.8 max=374 n=33
+readback_ms p50=5 p95=8 p99=8 avg=5.6 max=11 n=33
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.1 peak=8.7 | ws_mb avg=221 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1142 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0082.mp4
+--- cycle 83 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=38 capture_fail=0
+drops pool=0 queue=7 total=7 | encoded_in=31 mp4_samples=40 dup_frames=9
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=3 wgc_stale=30
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.25 actual_capture_fps=18.53 mp4_duration_s=2.05
+encoder_init_ms=260 finalize_ms=25 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=38
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=31
+encode_ms p50=8 p95=15 p99=16 avg=20.8 max=395 n=31
+readback_ms p50=6 p95=9 p99=9 avg=6.1 max=14 n=31
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.5 peak=6.8 | ws_mb avg=223 peak=239 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1148 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0083.mp4
+--- cycle 84 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=38 capture_fail=0
+drops pool=0 queue=8 total=8 | encoded_in=30 mp4_samples=40 dup_frames=10
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=3 wgc_stale=23
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.29 actual_capture_fps=18.53 mp4_duration_s=2.04
+encoder_init_ms=251 finalize_ms=38 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=38
+composite_ms p50=0 p95=2 p99=2 avg=0.4 max=5 n=30
+encode_ms p50=11 p95=24 p99=33 avg=28.2 max=466 n=30
+readback_ms p50=9 p95=21 p99=22 avg=10.3 max=30 n=30
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.5 peak=8.7 | ws_mb avg=222 peak=241 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1150 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0084.mp4
+--- cycle 85 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=36 capture_fail=0
+drops pool=0 queue=10 total=10 | encoded_in=26 mp4_samples=40 dup_frames=14
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=5 wgc_stale=22
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.29 actual_capture_fps=17.56 mp4_duration_s=2.03
+encoder_init_ms=320 finalize_ms=11 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=36
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=1 n=26
+encode_ms p50=9 p95=24 p99=29 avg=30.1 max=481 n=26
+readback_ms p50=6 p95=20 p99=22 avg=9.2 max=24 n=26
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.6 peak=7.1 | ws_mb avg=221 peak=242 | private_peak_mb=256
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1156 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0085.mp4
+--- cycle 86 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=40 attempts=41 missed=0 | captured=7 capture_fail=0
+drops pool=0 queue=2 total=2 | encoded_in=5 mp4_samples=39 dup_frames=34
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=34 wgc_stale=5
+rec_wall_ms=2004 media_dur_ms=1950 duration_error_ms=54 gate<=max(2xint,100ms)
+wall_s=3.18 actual_capture_fps=3.49 mp4_duration_s=2.00
+encoder_init_ms=416 finalize_ms=834 output_bytes=297166
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=7
+composite_ms p50=0 p95=0 p99=0 avg=0.4 max=2 n=5
+encode_ms p50=7 p95=10 p99=10 avg=184.8 max=898 n=5
+readback_ms p50=3 p95=3 p99=3 avg=3.4 max=5 n=5
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=3.1 peak=7.8 | ws_mb avg=218 peak=242 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1160 | threads_peak=21
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0086.mp4
+--- cycle 87 ---
+state=COMPLETED capture_status=OK duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=2 capture_fail=0
+drops pool=0 queue=0 total=0 | encoded_in=2 mp4_samples=40 dup_frames=38
+queue_hwm=1 gpu_pool_hwm=2 wgc_no_change=39 wgc_stale=0
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.45 actual_capture_fps=0.98 mp4_duration_s=2.03
+encoder_init_ms=246 finalize_ms=241 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=2
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=2
+encode_ms p50=7 p95=7 p99=7 avg=182.0 max=357 n=2
+readback_ms p50=4 p95=4 p99=4 avg=4.5 max=5 n=2
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=2.7 peak=5.2 | ws_mb avg=220 peak=242 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1167 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0087.mp4
+--- cycle 88 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=40 attempts=41 missed=0 | captured=23 capture_fail=0
+drops pool=0 queue=11 total=11 | encoded_in=12 mp4_samples=39 dup_frames=27
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=18 wgc_stale=19
+rec_wall_ms=2005 media_dur_ms=1950 duration_error_ms=55 gate<=max(2xint,100ms)
+wall_s=2.36 actual_capture_fps=11.47 mp4_duration_s=1.98
+encoder_init_ms=401 finalize_ms=143 output_bytes=297167
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=23
+composite_ms p50=0 p95=0 p99=0 avg=0.4 max=5 n=12
+encode_ms p50=12 p95=34 p99=34 avg=49.8 max=431 n=12
+readback_ms p50=10 p95=22 p99=22 avg=11.9 max=29 n=12
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.3 peak=9.0 | ws_mb avg=225 peak=242 | private_peak_mb=256
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1177 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0088.mp4
+--- cycle 89 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=22 capture_fail=0
+drops pool=0 queue=2 total=2 | encoded_in=20 mp4_samples=41 dup_frames=21
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=19 wgc_stale=7
+rec_wall_ms=2051 media_dur_ms=2050 duration_error_ms=1 gate<=max(2xint,100ms)
+wall_s=2.42 actual_capture_fps=10.73 mp4_duration_s=2.07
+encoder_init_ms=286 finalize_ms=55 output_bytes=393027
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=22
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=3 n=20
+encode_ms p50=10 p95=16 p99=16 avg=27.2 max=355 n=20
+readback_ms p50=7 p95=11 p99=11 avg=6.5 max=13 n=20
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.6 peak=7.3 | ws_mb avg=218 peak=242 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1180 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0089.mp4
+--- cycle 90 ---
+state=COMPLETED capture_status=OK duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=19 capture_fail=0
+drops pool=0 queue=0 total=0 | encoded_in=19 mp4_samples=41 dup_frames=22
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=22 wgc_stale=10
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.25 actual_capture_fps=9.27 mp4_duration_s=2.07
+encoder_init_ms=252 finalize_ms=30 output_bytes=328405
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=19
+composite_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=19
+encode_ms p50=10 p95=18 p99=18 avg=30.4 max=397 n=19
+readback_ms p50=7 p95=11 p99=11 avg=7.2 max=16 n=19
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.2 peak=6.0 | ws_mb avg=223 peak=242 | private_peak_mb=249
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1187 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0090.mp4
+--- cycle 91 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=23 capture_fail=0
+drops pool=0 queue=2 total=2 | encoded_in=21 mp4_samples=40 dup_frames=19
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=18 wgc_stale=10
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.24 actual_capture_fps=11.22 mp4_duration_s=2.03
+encoder_init_ms=346 finalize_ms=30 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=23
+composite_ms p50=0 p95=1 p99=1 avg=0.1 max=2 n=21
+encode_ms p50=11 p95=17 p99=17 avg=25.3 max=319 n=21
+readback_ms p50=7 p95=15 p99=15 avg=8.0 max=15 n=21
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.3 peak=6.5 | ws_mb avg=223 peak=242 | private_peak_mb=249
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1193 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0091.mp4
+--- cycle 92 ---
+state=COMPLETED capture_status=OK duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=17 capture_fail=0
+drops pool=0 queue=0 total=0 | encoded_in=17 mp4_samples=41 dup_frames=24
+queue_hwm=1 gpu_pool_hwm=2 wgc_no_change=24 wgc_stale=9
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.22 actual_capture_fps=8.29 mp4_duration_s=2.07
+encoder_init_ms=267 finalize_ms=16 output_bytes=336117
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=17
+composite_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=17
+encode_ms p50=9 p95=24 p99=24 avg=27.4 max=295 n=17
+readback_ms p50=5 p95=16 p99=16 avg=7.9 max=22 n=17
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.0 peak=6.4 | ws_mb avg=222 peak=242 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1199 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0092.mp4
+--- cycle 93 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=17 capture_fail=0
+drops pool=0 queue=1 total=1 | encoded_in=16 mp4_samples=40 dup_frames=24
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=24 wgc_stale=8
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.31 actual_capture_fps=8.29 mp4_duration_s=2.03
+encoder_init_ms=252 finalize_ms=12 output_bytes=330785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=17
+composite_ms p50=0 p95=0 p99=0 avg=0.2 max=3 n=16
+encode_ms p50=10 p95=31 p99=31 avg=36.9 max=387 n=16
+readback_ms p50=7 p95=27 p99=27 avg=10.7 max=27 n=16
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.8 peak=6.9 | ws_mb avg=222 peak=242 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1203 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0093.mp4
+--- cycle 94 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=30 capture_fail=0
+drops pool=0 queue=6 total=6 | encoded_in=24 mp4_samples=40 dup_frames=16
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=11 wgc_stale=16
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.30 actual_capture_fps=14.63 mp4_duration_s=2.02
+encoder_init_ms=296 finalize_ms=13 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=30
+composite_ms p50=0 p95=0 p99=2 avg=0.2 max=3 n=24
+encode_ms p50=11 p95=22 p99=23 avg=33.9 max=540 n=24
+readback_ms p50=6 p95=16 p99=17 avg=8.5 max=18 n=24
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.7 peak=6.6 | ws_mb avg=220 peak=252 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1211 | threads_peak=22
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0094.mp4
+--- cycle 95 ---
+state=COMPLETED capture_status=OK duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=40 attempts=41 missed=0 | captured=27 capture_fail=0
+drops pool=0 queue=0 total=0 | encoded_in=27 mp4_samples=40 dup_frames=13
+queue_hwm=3 gpu_pool_hwm=2 wgc_no_change=14 wgc_stale=16
+rec_wall_ms=2006 media_dur_ms=2000 duration_error_ms=6 gate<=max(2xint,100ms)
+wall_s=2.31 actual_capture_fps=13.45 mp4_duration_s=2.03
+encoder_init_ms=265 finalize_ms=22 output_bytes=370523
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=27
+composite_ms p50=0 p95=0 p99=1 avg=0.1 max=2 n=27
+encode_ms p50=9 p95=18 p99=27 avg=21.8 max=313 n=27
+readback_ms p50=5 p95=15 p99=16 avg=7.5 max=19 n=27
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=4.6 peak=7.1 | ws_mb avg=223 peak=252 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1217 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0095.mp4
+--- cycle 96 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=22 total=22 | encoded_in=18 mp4_samples=40 dup_frames=22
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=24
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.42 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=581 finalize_ms=28 output_bytes=312786
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=1 avg=0.2 max=2 n=18
+encode_ms p50=16 p95=35 p99=35 avg=62.7 max=815 n=18
+readback_ms p50=11 p95=28 p99=28 avg=13.9 max=31 n=18
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=7.1 peak=9.6 | ws_mb avg=225 peak=252 | private_peak_mb=266
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1223 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0096.mp4
+--- cycle 97 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=40 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=9 total=9 | encoded_in=31 mp4_samples=40 dup_frames=9
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=27
+rec_wall_ms=2001 media_dur_ms=2000 duration_error_ms=1 gate<=max(2xint,100ms)
+wall_s=2.26 actual_capture_fps=19.99 mp4_duration_s=2.04
+encoder_init_ms=305 finalize_ms=15 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=1 avg=0.2 max=3 n=31
+encode_ms p50=10 p95=25 p99=27 avg=25.9 max=430 n=31
+readback_ms p50=6 p95=21 p99=23 avg=9.4 max=23 n=31
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.7 peak=9.3 | ws_mb avg=221 peak=252 | private_peak_mb=245
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1229 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0097.mp4
+--- cycle 98 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=10 total=10 | encoded_in=30 mp4_samples=40 dup_frames=10
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=35
+rec_wall_ms=2050 media_dur_ms=2000 duration_error_ms=50 gate<=max(2xint,100ms)
+wall_s=2.23 actual_capture_fps=19.51 mp4_duration_s=2.03
+encoder_init_ms=318 finalize_ms=10 output_bytes=312785
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=30
+encode_ms p50=11 p95=28 p99=30 avg=27.6 max=459 n=30
+readback_ms p50=7 p95=22 p99=24 avg=9.8 max=25 n=30
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.7 peak=9.2 | ws_mb avg=220 peak=252 | private_peak_mb=252
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1235 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0098.mp4
+--- cycle 99 ---
+state=COMPLETED capture_status=DEGRADED duration_gate=PASS error=-
+monitor=\\.\DISPLAY1 id=\\?\DISPLAY#AUS24DB#4&3a3384b4&0&UID206419#{e6f07b5f-ee97-4a90-b076-33f57bf4eaa7} primary=true rect=1920x1080@(0,0) profile=wgc-gpu-hw-720p20
+encoder=Intel® Quick Sync Video H.264 Encoder MF [hw] verified_hw=Some(true)
+combo=wgc+d3d11+hwmft gpu=Intel(R) UHD Graphics 630 vram_mb=128 gpu_enc=NOT AVAILABLE (PDH counters not implemented)
+gpu_input_path=readback (dxgi-surface REJECTED on write: WriteSample: The parameter is incorrect. (0x80070057))
+slots sched=41 attempts=41 missed=0 | captured=40 capture_fail=0
+drops pool=0 queue=10 total=10 | encoded_in=30 mp4_samples=41 dup_frames=11
+queue_hwm=4 gpu_pool_hwm=2 wgc_no_change=1 wgc_stale=26
+rec_wall_ms=2050 media_dur_ms=2050 duration_error_ms=0 gate<=max(2xint,100ms)
+wall_s=2.27 actual_capture_fps=19.51 mp4_duration_s=2.07
+encoder_init_ms=436 finalize_ms=14 output_bytes=328406
+capture_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=40
+composite_ms p50=0 p95=1 p99=1 avg=0.1 max=2 n=30
+encode_ms p50=13 p95=29 p99=33 avg=25.1 max=373 n=30
+readback_ms p50=10 p95=20 p99=21 avg=10.7 max=31 n=30
+upload_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+colorconv_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=0
+cpu% avg=5.6 peak=9.1 | ws_mb avg=223 peak=252 | private_peak_mb=259
+gdi_handles 0 -> 0 peak=0 | proc_handles_peak=1239 | threads_peak=23
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\d5\cycle_0099.mp4
+gdi_handles session-start baseline=0

@@ -1,0 +1,11 @@
+[package]
+name = "spike-egui-glow"
+version = "0.1.0"
+edition = "2021"
+description = "D2 GUI spike: egui/eframe + Glow renderer"
+
+[dependencies]
+eframe = { version = "0.33", default-features = false, features = [
+    "glow",
+    "default_fonts",
+] }

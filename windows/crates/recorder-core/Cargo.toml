@@ -1,0 +1,18 @@
+[package]
+name = "recorder-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sco-log = { path = "../sco-log" }
+frame-pool = { path = "../frame-pool" }
+capture-screen = { path = "../capture-screen" }
+capture-audio = { path = "../capture-audio" }
+capture-camera = { path = "../capture-camera" }
+capture-wgc = { path = "../capture-wgc" }
+compositor = { path = "../compositor" }
+compositor-d3d11 = { path = "../compositor-d3d11" }
+d3d11-core = { path = "../d3d11-core" }
+media-encoder = { path = "../media-encoder" }
+recording-profiles = { path = "../recording-profiles" }
+windows = { workspace = true }

@@ -1,0 +1,8 @@
+[package]
+name = "media-encoder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sco-log = { path = "../sco-log" }
+windows = { workspace = true }

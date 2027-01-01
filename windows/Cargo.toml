@@ -1,0 +1,76 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/sco-log",
+    "crates/frame-pool",
+    "crates/d3d11-core",
+    "crates/capture-screen",
+    "crates/capture-wgc",
+    "crates/capture-audio",
+    "crates/capture-camera",
+    "crates/compositor-d3d11",
+    "crates/compositor",
+    "crates/media-encoder",
+    "crates/recording-profiles",
+    "crates/recorder-core",
+    "crates/recorder-cli",
+    "crates/hardware-probe",
+    "crates/spike-egui-glow",
+    "crates/spike-egui-wgpu",
+    "crates/spike-win32",
+    "crates/sco-gui",
+]
+
+# Shared windows-rs feature surface — single declaration so every crate
+# compiles the same windows crate build. Keep sorted; add features only
+# when a crate actually needs them (each feature inflates build time).
+[workspace.dependencies]
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Direct3D_Fxc",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Graphics_Gdi",
+    "Win32_Media_Audio",
+    "Win32_Media_KernelStreaming",
+    "Win32_Media_MediaFoundation",
+    "Win32_Devices_FunctionDiscovery",
+    "Win32_Networking_WinHttp",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Com",
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Kernel",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_Ole",
+    "Win32_System_Performance",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_System_Variant",
+    "Win32_System_WinRT",
+    "Win32_System_WinRT_Direct3D11",
+    "Win32_System_WinRT_Graphics_Capture",
+    "Win32_UI_Controls_Dialogs",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_PropertiesSystem",
+    "Win32_UI_WindowsAndMessaging",
+    "Graphics_Capture",
+    "Graphics_DirectX",
+    "Graphics_DirectX_Direct3D11",
+] }
+
+[profile.dev]
+incremental = true
+
+[profile.release]
+lto = "thin"
+strip = "symbols"

@@ -1,0 +1,1301 @@
+--- cycle 0 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.48 actual_capture_fps=15.20 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=164 finalize_ms=29 output_bytes=84529
+capture_ms p50=40 p95=58 p99=58 avg=43.1 max=61 n=16
+composite_ms p50=7 p95=13 p99=13 avg=8.6 max=16 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=2 n=16
+cpu% avg=4.5 peak=5.1 | ws_mb avg=73 peak=101 | private_peak_mb=128
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=539 | threads_peak=30
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0000.mp4
+--- cycle 1 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.16 actual_capture_fps=15.10 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=35 finalize_ms=7 output_bytes=84851
+capture_ms p50=36 p95=47 p99=47 avg=38.4 max=59 n=16
+composite_ms p50=7 p95=13 p99=13 avg=8.3 max=15 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=3.1 peak=3.7 | ws_mb avg=87 peak=101 | private_peak_mb=128
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=537 | threads_peak=31
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0001.mp4
+--- cycle 2 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.16 actual_capture_fps=15.45 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=15 finalize_ms=29 output_bytes=95888
+capture_ms p50=39 p95=51 p99=51 avg=42.2 max=59 n=16
+composite_ms p50=7 p95=10 p99=10 avg=7.9 max=14 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=4.8 peak=6.5 | ws_mb avg=77 peak=103 | private_peak_mb=128
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=539 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0002.mp4
+--- cycle 3 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.09 actual_capture_fps=15.39 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=11 finalize_ms=5 output_bytes=63891
+capture_ms p50=42 p95=59 p99=59 avg=45.4 max=62 n=16
+composite_ms p50=7 p95=13 p99=13 avg=7.9 max=17 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=1 n=16
+cpu% avg=3.7 peak=4.8 | ws_mb avg=65 peak=103 | private_peak_mb=128
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=539 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0003.mp4
+--- cycle 4 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.36 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=11 finalize_ms=29 output_bytes=63891
+capture_ms p50=48 p95=68 p99=68 avg=48.8 max=72 n=16
+composite_ms p50=8 p95=12 p99=12 avg=8.8 max=16 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=1 n=16
+cpu% avg=5.2 peak=6.0 | ws_mb avg=69 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=537 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0004.mp4
+--- cycle 5 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.23 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=22 finalize_ms=20 output_bytes=64145
+capture_ms p50=50 p95=59 p99=59 avg=50.6 max=60 n=16
+composite_ms p50=8 p95=10 p99=10 avg=7.9 max=10 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.3 max=1 n=16
+cpu% avg=5.0 peak=5.6 | ws_mb avg=89 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=537 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0005.mp4
+--- cycle 6 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.21 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=23 finalize_ms=14 output_bytes=67422
+capture_ms p50=49 p95=64 p99=64 avg=51.5 max=73 n=16
+composite_ms p50=7 p95=9 p99=9 avg=7.4 max=9 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=1 n=16
+cpu% avg=4.0 peak=6.0 | ws_mb avg=75 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=537 | threads_peak=31
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0006.mp4
+--- cycle 7 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.39 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=21 finalize_ms=26 output_bytes=84630
+capture_ms p50=48 p95=53 p99=53 avg=47.0 max=59 n=16
+composite_ms p50=7 p95=12 p99=12 avg=8.4 max=12 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.5 max=1 n=16
+cpu% avg=4.9 peak=5.2 | ws_mb avg=93 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=537 | threads_peak=31
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0007.mp4
+--- cycle 8 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.17 actual_capture_fps=15.04 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=23 finalize_ms=28 output_bytes=101632
+capture_ms p50=49 p95=64 p99=64 avg=48.1 max=66 n=16
+composite_ms p50=8 p95=32 p99=32 avg=12.5 max=35 n=16
+encode_ms p50=1 p95=2 p99=2 avg=1.0 max=3 n=16
+cpu% avg=5.0 peak=7.3 | ws_mb avg=89 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=540 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0008.mp4
+--- cycle 9 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.16 actual_capture_fps=14.95 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=38 finalize_ms=7 output_bytes=66034
+capture_ms p50=40 p95=54 p99=54 avg=43.0 max=69 n=16
+composite_ms p50=7 p95=10 p99=10 avg=7.6 max=11 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.6 max=2 n=16
+cpu% avg=3.0 peak=3.8 | ws_mb avg=87 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=543 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0009.mp4
+--- cycle 10 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.23 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=12 finalize_ms=20 output_bytes=85183
+capture_ms p50=40 p95=50 p99=50 avg=42.5 max=62 n=16
+composite_ms p50=7 p95=9 p99=9 avg=7.1 max=10 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=1 n=16
+cpu% avg=4.1 peak=5.3 | ws_mb avg=93 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=542 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0010.mp4
+--- cycle 11 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.10 actual_capture_fps=15.45 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=14 finalize_ms=23 output_bytes=111279
+capture_ms p50=39 p95=54 p99=54 avg=43.0 max=66 n=16
+composite_ms p50=7 p95=11 p99=11 avg=8.1 max=12 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=2 n=16
+cpu% avg=4.4 peak=5.6 | ws_mb avg=66 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=542 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0011.mp4
+--- cycle 12 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=14.88 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=14 output_bytes=78701
+capture_ms p50=53 p95=73 p99=73 avg=57.2 max=79 n=16
+composite_ms p50=9 p95=12 p99=12 avg=9.6 max=13 n=16
+encode_ms p50=1 p95=2 p99=2 avg=1.1 max=2 n=16
+cpu% avg=5.2 peak=5.3 | ws_mb avg=95 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=538 | threads_peak=31
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0012.mp4
+--- cycle 13 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.30 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=74 finalize_ms=3 output_bytes=65934
+capture_ms p50=50 p95=67 p99=67 avg=55.2 max=77 n=16
+composite_ms p50=7 p95=13 p99=13 avg=8.8 max=15 n=16
+encode_ms p50=1 p95=2 p99=2 avg=0.9 max=2 n=16
+cpu% avg=6.0 peak=6.0 | ws_mb avg=93 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=538 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0013.mp4
+--- cycle 14 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.09 actual_capture_fps=15.35 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=13 finalize_ms=11 output_bytes=67977
+capture_ms p50=46 p95=55 p99=55 avg=44.4 max=59 n=16
+composite_ms p50=8 p95=14 p99=14 avg=9.1 max=14 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.8 max=2 n=16
+cpu% avg=6.1 peak=7.8 | ws_mb avg=66 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=540 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0014.mp4
+--- cycle 15 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.16 actual_capture_fps=15.23 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=54 finalize_ms=33 output_bytes=70340
+capture_ms p50=48 p95=62 p99=62 avg=51.1 max=64 n=16
+composite_ms p50=7 p95=8 p99=8 avg=7.6 max=23 n=16
+encode_ms p50=1 p95=2 p99=2 avg=0.7 max=2 n=16
+cpu% avg=3.3 peak=5.5 | ws_mb avg=78 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=542 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0015.mp4
+--- cycle 16 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=15 dropped=0 written=15 queue_hwm=1
+wall_s=1.37 actual_capture_fps=14.42 mp4_duration_s=1.00 mp4_samples=15
+encoder_init_ms=12 finalize_ms=186 output_bytes=66517
+capture_ms p50=60 p95=80 p99=80 avg=59.5 max=86 n=15
+composite_ms p50=9 p95=21 p99=21 avg=10.7 max=23 n=15
+encode_ms p50=1 p95=2 p99=2 avg=0.9 max=2 n=15
+cpu% avg=3.8 peak=6.0 | ws_mb avg=71 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=542 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0016.mp4
+--- cycle 17 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=15 dropped=0 written=15 queue_hwm=1
+wall_s=1.09 actual_capture_fps=14.91 mp4_duration_s=1.00 mp4_samples=15
+encoder_init_ms=18 finalize_ms=26 output_bytes=175090
+capture_ms p50=64 p95=77 p99=77 avg=64.7 max=81 n=15
+composite_ms p50=12 p95=15 p99=15 avg=12.9 max=29 n=15
+encode_ms p50=1 p95=3 p99=3 avg=1.7 max=8 n=15
+cpu% avg=5.5 peak=6.2 | ws_mb avg=70 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=544 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0017.mp4
+--- cycle 18 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.16 actual_capture_fps=15.48 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=12 finalize_ms=27 output_bytes=135473
+capture_ms p50=46 p95=73 p99=73 avg=48.8 max=79 n=16
+composite_ms p50=9 p95=14 p99=14 avg=9.6 max=14 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.7 max=2 n=16
+cpu% avg=4.6 peak=8.1 | ws_mb avg=69 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=545 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0018.mp4
+--- cycle 19 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.18 actual_capture_fps=15.39 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=43 finalize_ms=45 output_bytes=143573
+capture_ms p50=45 p95=54 p99=54 avg=44.4 max=55 n=16
+composite_ms p50=8 p95=14 p99=14 avg=9.3 max=14 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=2 n=16
+cpu% avg=5.4 peak=7.7 | ws_mb avg=90 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=546 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0019.mp4
+--- cycle 20 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.36 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=12 finalize_ms=29 output_bytes=188397
+capture_ms p50=40 p95=61 p99=61 avg=44.1 max=68 n=16
+composite_ms p50=8 p95=11 p99=11 avg=8.5 max=12 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.3 max=1 n=16
+cpu% avg=6.0 peak=6.6 | ws_mb avg=94 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=545 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0020.mp4
+--- cycle 21 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.24 actual_capture_fps=14.86 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=15 finalize_ms=54 output_bytes=146945
+capture_ms p50=57 p95=66 p99=66 avg=56.0 max=76 n=16
+composite_ms p50=8 p95=16 p99=16 avg=9.9 max=23 n=16
+encode_ms p50=0 p95=2 p99=2 avg=0.6 max=2 n=16
+cpu% avg=4.5 peak=6.0 | ws_mb avg=91 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=545 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0021.mp4
+--- cycle 22 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=15 dropped=0 written=15 queue_hwm=1
+wall_s=1.14 actual_capture_fps=14.72 mp4_duration_s=1.00 mp4_samples=15
+encoder_init_ms=50 finalize_ms=21 output_bytes=103143
+capture_ms p50=63 p95=82 p99=82 avg=67.3 max=86 n=15
+composite_ms p50=13 p95=30 p99=30 avg=15.1 max=32 n=15
+encode_ms p50=2 p95=3 p99=3 avg=1.7 max=3 n=15
+cpu% avg=5.7 peak=6.8 | ws_mb avg=69 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=547 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0022.mp4
+--- cycle 23 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.18 actual_capture_fps=15.24 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=60 finalize_ms=15 output_bytes=61164
+capture_ms p50=62 p95=67 p99=67 avg=61.6 max=68 n=16
+composite_ms p50=9 p95=13 p99=13 avg=9.5 max=13 n=16
+encode_ms p50=1 p95=1 p99=1 avg=1.1 max=2 n=16
+cpu% avg=6.6 peak=7.0 | ws_mb avg=95 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=548 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0023.mp4
+--- cycle 24 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.19 actual_capture_fps=14.86 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=46 finalize_ms=12 output_bytes=69758
+capture_ms p50=63 p95=80 p99=80 avg=64.9 max=88 n=16
+composite_ms p50=12 p95=16 p99=16 avg=12.2 max=18 n=16
+encode_ms p50=1 p95=2 p99=2 avg=1.2 max=3 n=16
+cpu% avg=6.8 peak=7.6 | ws_mb avg=96 peak=104 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=4 | proc_handles_peak=548 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0024.mp4
+--- cycle 25 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=15 dropped=0 written=15 queue_hwm=1
+wall_s=1.11 actual_capture_fps=14.67 mp4_duration_s=1.00 mp4_samples=15
+encoder_init_ms=28 finalize_ms=10 output_bytes=64131
+capture_ms p50=66 p95=77 p99=77 avg=66.8 max=80 n=15
+composite_ms p50=12 p95=32 p99=32 avg=16.5 max=47 n=15
+encode_ms p50=2 p95=4 p99=4 avg=2.6 max=13 n=15
+cpu% avg=5.7 peak=5.9 | ws_mb avg=69 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=550 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0025.mp4
+--- cycle 26 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=14 dropped=0 written=14 queue_hwm=1
+wall_s=1.18 actual_capture_fps=13.15 mp4_duration_s=0.93 mp4_samples=14
+encoder_init_ms=16 finalize_ms=19 output_bytes=138963
+capture_ms p50=76 p95=83 p99=83 avg=75.5 max=85 n=14
+composite_ms p50=15 p95=16 p99=16 avg=14.7 max=16 n=14
+encode_ms p50=1 p95=2 p99=2 avg=1.3 max=3 n=14
+cpu% avg=7.4 peak=7.5 | ws_mb avg=76 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=550 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0026.mp4
+--- cycle 27 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.17 actual_capture_fps=15.35 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=50 finalize_ms=12 output_bytes=77932
+capture_ms p50=46 p95=61 p99=61 avg=47.9 max=63 n=16
+composite_ms p50=9 p95=13 p99=13 avg=9.6 max=14 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.8 max=1 n=16
+cpu% avg=5.0 peak=5.2 | ws_mb avg=96 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=551 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0027.mp4
+--- cycle 28 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.13 actual_capture_fps=15.26 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=41 finalize_ms=10 output_bytes=65385
+capture_ms p50=63 p95=69 p99=69 avg=61.0 max=73 n=16
+composite_ms p50=9 p95=13 p99=13 avg=9.6 max=16 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.6 max=2 n=16
+cpu% avg=5.3 peak=6.4 | ws_mb avg=96 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=551 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0028.mp4
+--- cycle 29 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.25 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=7 finalize_ms=22 output_bytes=98188
+capture_ms p50=47 p95=77 p99=77 avg=49.4 max=89 n=16
+composite_ms p50=8 p95=16 p99=16 avg=9.6 max=16 n=16
+encode_ms p50=1 p95=2 p99=2 avg=0.8 max=2 n=16
+cpu% avg=5.0 peak=7.1 | ws_mb avg=66 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=550 | threads_peak=34
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0029.mp4
+--- cycle 30 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=15 dropped=0 written=15 queue_hwm=1
+wall_s=1.16 actual_capture_fps=14.73 mp4_duration_s=1.00 mp4_samples=15
+encoder_init_ms=37 finalize_ms=41 output_bytes=116892
+capture_ms p50=49 p95=74 p99=74 avg=50.3 max=76 n=15
+composite_ms p50=9 p95=16 p99=16 avg=10.3 max=16 n=15
+encode_ms p50=0 p95=1 p99=1 avg=0.5 max=2 n=15
+cpu% avg=5.2 peak=6.1 | ws_mb avg=94 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=551 | threads_peak=34
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0030.mp4
+--- cycle 31 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.16 actual_capture_fps=15.34 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=44 finalize_ms=14 output_bytes=74363
+capture_ms p50=42 p95=67 p99=67 avg=48.1 max=74 n=16
+composite_ms p50=8 p95=11 p99=11 avg=8.3 max=13 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=1 n=16
+cpu% avg=6.0 peak=6.8 | ws_mb avg=96 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=551 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0031.mp4
+--- cycle 32 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.09 actual_capture_fps=15.27 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=10 finalize_ms=9 output_bytes=108933
+capture_ms p50=44 p95=56 p99=56 avg=46.0 max=56 n=16
+composite_ms p50=8 p95=13 p99=13 avg=8.1 max=13 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=1 n=16
+cpu% avg=4.4 peak=5.9 | ws_mb avg=66 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=550 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0032.mp4
+--- cycle 33 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.10 actual_capture_fps=15.49 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=10 finalize_ms=10 output_bytes=107549
+capture_ms p50=36 p95=62 p99=62 avg=42.9 max=64 n=16
+composite_ms p50=9 p95=13 p99=13 avg=9.1 max=14 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=1 n=16
+cpu% avg=5.4 peak=6.2 | ws_mb avg=70 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=550 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0033.mp4
+--- cycle 34 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.39 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=12 finalize_ms=24 output_bytes=75212
+capture_ms p50=40 p95=47 p99=47 avg=42.5 max=55 n=16
+composite_ms p50=7 p95=10 p99=10 avg=7.8 max=12 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=4.5 peak=4.8 | ws_mb avg=83 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=539 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0034.mp4
+--- cycle 35 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=15 dropped=0 written=15 queue_hwm=1
+wall_s=1.17 actual_capture_fps=14.21 mp4_duration_s=1.00 mp4_samples=15
+encoder_init_ms=64 finalize_ms=13 output_bytes=118750
+capture_ms p50=62 p95=91 p99=91 avg=63.7 max=96 n=15
+composite_ms p50=13 p95=25 p99=25 avg=17.5 max=76 n=15
+encode_ms p50=1 p95=2 p99=2 avg=1.3 max=3 n=15
+cpu% avg=6.0 peak=7.8 | ws_mb avg=84 peak=105 | private_peak_mb=129
+gdi_handles 0 -> 3 peak=4 | proc_handles_peak=539 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0035.mp4
+--- cycle 36 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.09 actual_capture_fps=15.28 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=13 finalize_ms=6 output_bytes=59895
+capture_ms p50=47 p95=52 p99=52 avg=48.5 max=60 n=16
+composite_ms p50=8 p95=9 p99=9 avg=7.8 max=10 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=5.2 peak=7.1 | ws_mb avg=82 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=539 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0036.mp4
+--- cycle 37 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.10 actual_capture_fps=15.32 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=6 finalize_ms=21 output_bytes=60176
+capture_ms p50=40 p95=47 p99=47 avg=41.0 max=48 n=16
+composite_ms p50=8 p95=10 p99=10 avg=8.3 max=13 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=2 n=16
+cpu% avg=4.9 peak=6.4 | ws_mb avg=66 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=539 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0037.mp4
+--- cycle 38 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.16 actual_capture_fps=15.35 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=23 finalize_ms=34 output_bytes=250347
+capture_ms p50=56 p95=68 p99=68 avg=55.3 max=69 n=16
+composite_ms p50=9 p95=12 p99=12 avg=9.2 max=15 n=16
+encode_ms p50=1 p95=2 p99=2 avg=0.9 max=2 n=16
+cpu% avg=5.6 peak=5.7 | ws_mb avg=84 peak=105 | private_peak_mb=132
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=541 | threads_peak=33
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0038.mp4
+--- cycle 39 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.51 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=75 finalize_ms=15 output_bytes=168998
+capture_ms p50=29 p95=32 p99=32 avg=30.1 max=36 n=16
+composite_ms p50=6 p95=7 p99=7 avg=6.3 max=9 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=2.7 peak=3.2 | ws_mb avg=76 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=4 | proc_handles_peak=542 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0039.mp4
+--- cycle 40 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.14 actual_capture_fps=15.37 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=20 finalize_ms=13 output_bytes=168998
+capture_ms p50=40 p95=44 p99=44 avg=40.3 max=46 n=16
+composite_ms p50=6 p95=7 p99=7 avg=6.1 max=8 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.0 max=0 n=16
+cpu% avg=2.5 peak=4.6 | ws_mb avg=72 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=541 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0040.mp4
+--- cycle 41 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.50 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=26 finalize_ms=10 output_bytes=169008
+capture_ms p50=32 p95=40 p99=40 avg=33.4 max=47 n=16
+composite_ms p50=7 p95=8 p99=8 avg=7.0 max=11 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.7 max=2 n=16
+cpu% avg=4.0 peak=4.1 | ws_mb avg=89 peak=105 | private_peak_mb=132
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=541 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0041.mp4
+--- cycle 42 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.28 actual_capture_fps=15.17 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=75 finalize_ms=32 output_bytes=169008
+capture_ms p50=38 p95=54 p99=54 avg=41.2 max=59 n=16
+composite_ms p50=7 p95=12 p99=12 avg=8.6 max=14 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.9 max=2 n=16
+cpu% avg=3.8 peak=5.2 | ws_mb avg=85 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=4 | proc_handles_peak=541 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0042.mp4
+--- cycle 43 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.49 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=43 finalize_ms=9 output_bytes=169008
+capture_ms p50=33 p95=39 p99=39 avg=33.8 max=40 n=16
+composite_ms p50=7 p95=10 p99=10 avg=7.2 max=10 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=3.9 peak=3.9 | ws_mb avg=92 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=542 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0043.mp4
+--- cycle 44 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.17 actual_capture_fps=15.12 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=57 finalize_ms=9 output_bytes=169480
+capture_ms p50=46 p95=51 p99=51 avg=46.8 max=58 n=16
+composite_ms p50=8 p95=10 p99=10 avg=8.1 max=11 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.5 max=1 n=16
+cpu% avg=4.4 peak=5.2 | ws_mb avg=90 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 4 peak=4 | proc_handles_peak=541 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0044.mp4
+--- cycle 45 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=14.94 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=7 finalize_ms=16 output_bytes=169078
+capture_ms p50=66 p95=72 p99=72 avg=63.6 max=75 n=16
+composite_ms p50=15 p95=24 p99=24 avg=15.7 max=26 n=16
+encode_ms p50=1 p95=2 p99=2 avg=1.1 max=4 n=16
+cpu% avg=7.4 peak=9.7 | ws_mb avg=70 peak=105 | private_peak_mb=132
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=541 | threads_peak=32
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0045.mp4
+--- cycle 46 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.18 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=25 finalize_ms=16 output_bytes=243528
+capture_ms p50=53 p95=71 p99=71 avg=56.6 max=82 n=16
+composite_ms p50=8 p95=12 p99=12 avg=8.9 max=12 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=2 n=16
+cpu% avg=6.1 peak=8.3 | ws_mb avg=94 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=541 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0046.mp4
+--- cycle 47 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.20 actual_capture_fps=15.08 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=44 finalize_ms=40 output_bytes=88814
+capture_ms p50=42 p95=61 p99=61 avg=45.6 max=62 n=16
+composite_ms p50=8 p95=13 p99=13 avg=8.3 max=13 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=1 n=16
+cpu% avg=6.5 peak=6.6 | ws_mb avg=91 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 4 peak=4 | proc_handles_peak=542 | threads_peak=30
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0047.mp4
+--- cycle 48 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.39 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=20 output_bytes=116038
+capture_ms p50=51 p95=67 p99=67 avg=52.4 max=73 n=16
+composite_ms p50=10 p95=14 p99=14 avg=10.1 max=16 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=1 n=16
+cpu% avg=6.7 peak=7.0 | ws_mb avg=70 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=543 | threads_peak=30
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0048.mp4
+--- cycle 49 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.14 actual_capture_fps=15.31 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=11 finalize_ms=6 output_bytes=82426
+capture_ms p50=48 p95=61 p99=61 avg=48.1 max=63 n=16
+composite_ms p50=7 p95=9 p99=9 avg=7.3 max=11 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=4.9 peak=6.4 | ws_mb avg=82 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=545 | threads_peak=30
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0049.mp4
+--- cycle 50 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.08 actual_capture_fps=15.46 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=16 output_bytes=82344
+capture_ms p50=34 p95=37 p99=37 avg=33.9 max=40 n=16
+composite_ms p50=6 p95=8 p99=8 avg=6.5 max=8 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=5.0 peak=5.1 | ws_mb avg=76 peak=105 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=545 | threads_peak=30
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0050.mp4
+--- cycle 51 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.14 actual_capture_fps=15.37 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=20 finalize_ms=18 output_bytes=127218
+capture_ms p50=43 p95=56 p99=56 avg=44.5 max=62 n=16
+composite_ms p50=6 p95=8 p99=8 avg=6.4 max=10 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=16
+cpu% avg=3.6 peak=4.0 | ws_mb avg=95 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=545 | threads_peak=30
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0051.mp4
+--- cycle 52 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.09 actual_capture_fps=15.40 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=8 output_bytes=84767
+capture_ms p50=43 p95=44 p99=44 avg=42.2 max=47 n=16
+composite_ms p50=6 p95=10 p99=10 avg=6.8 max=10 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=16
+cpu% avg=4.2 peak=4.9 | ws_mb avg=90 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=543 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0052.mp4
+--- cycle 53 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.08 actual_capture_fps=15.42 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=7 finalize_ms=10 output_bytes=161272
+capture_ms p50=34 p95=50 p99=50 avg=35.7 max=53 n=16
+composite_ms p50=6 p95=9 p99=9 avg=6.6 max=9 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=4.8 peak=6.2 | ws_mb avg=87 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=4 | proc_handles_peak=545 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0053.mp4
+--- cycle 54 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.14 actual_capture_fps=15.31 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=8 finalize_ms=70 output_bytes=96216
+capture_ms p50=41 p95=45 p99=45 avg=41.6 max=48 n=16
+composite_ms p50=6 p95=7 p99=7 avg=6.0 max=7 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.3 max=2 n=16
+cpu% avg=3.4 peak=4.8 | ws_mb avg=75 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=547 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0054.mp4
+--- cycle 55 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.47 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=61 finalize_ms=21 output_bytes=95997
+capture_ms p50=33 p95=37 p99=37 avg=33.7 max=37 n=16
+composite_ms p50=6 p95=7 p99=7 avg=6.2 max=7 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=2.5 peak=3.1 | ws_mb avg=73 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=548 | threads_peak=27
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0055.mp4
+--- cycle 56 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.10 actual_capture_fps=15.27 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=6 finalize_ms=9 output_bytes=95855
+capture_ms p50=49 p95=56 p99=56 avg=49.4 max=56 n=16
+composite_ms p50=7 p95=8 p99=8 avg=7.1 max=9 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=4.7 peak=5.1 | ws_mb avg=84 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=538 | threads_peak=26
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0056.mp4
+--- cycle 57 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.13 actual_capture_fps=15.37 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=30 output_bytes=102811
+capture_ms p50=32 p95=39 p99=39 avg=32.9 max=40 n=16
+composite_ms p50=6 p95=8 p99=8 avg=6.6 max=8 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=16
+cpu% avg=3.4 peak=3.9 | ws_mb avg=90 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=4 | proc_handles_peak=538 | threads_peak=27
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0057.mp4
+--- cycle 58 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.14 actual_capture_fps=15.39 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=13 finalize_ms=20 output_bytes=101356
+capture_ms p50=33 p95=36 p99=36 avg=33.6 max=39 n=16
+composite_ms p50=6 p95=8 p99=8 avg=6.4 max=8 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=3.7 peak=6.0 | ws_mb avg=75 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=540 | threads_peak=27
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0058.mp4
+--- cycle 59 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.42 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=33 finalize_ms=26 output_bytes=100728
+capture_ms p50=36 p95=41 p99=41 avg=37.0 max=48 n=16
+composite_ms p50=6 p95=7 p99=7 avg=5.9 max=7 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=2.7 peak=3.4 | ws_mb avg=88 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=541 | threads_peak=27
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0059.mp4
+--- cycle 60 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.18 actual_capture_fps=14.98 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=10 finalize_ms=12 output_bytes=114057
+capture_ms p50=40 p95=67 p99=67 avg=47.9 max=67 n=16
+composite_ms p50=7 p95=15 p99=15 avg=9.7 max=17 n=16
+encode_ms p50=1 p95=3 p99=3 avg=1.2 max=3 n=16
+cpu% avg=3.5 peak=6.6 | ws_mb avg=83 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=542 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0060.mp4
+--- cycle 61 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.48 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=33 finalize_ms=18 output_bytes=100139
+capture_ms p50=33 p95=39 p99=39 avg=34.1 max=46 n=16
+composite_ms p50=7 p95=8 p99=8 avg=6.8 max=9 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=1 n=16
+cpu% avg=4.5 peak=4.9 | ws_mb avg=93 peak=109 | private_peak_mb=130
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=542 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0061.mp4
+--- cycle 62 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.12 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=18 output_bytes=146074
+capture_ms p50=38 p95=60 p99=60 avg=43.9 max=64 n=16
+composite_ms p50=8 p95=11 p99=11 avg=8.4 max=12 n=16
+encode_ms p50=1 p95=2 p99=2 avg=0.8 max=2 n=16
+cpu% avg=5.0 peak=5.4 | ws_mb avg=99 peak=111 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=542 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0062.mp4
+--- cycle 63 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.21 actual_capture_fps=14.91 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=23 finalize_ms=18 output_bytes=98218
+capture_ms p50=66 p95=70 p99=70 avg=66.4 max=71 n=16
+composite_ms p50=16 p95=26 p99=26 avg=18.4 max=31 n=16
+encode_ms p50=2 p95=5 p99=5 avg=2.4 max=5 n=16
+cpu% avg=5.7 peak=6.4 | ws_mb avg=101 peak=113 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=542 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0063.mp4
+--- cycle 64 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.24 actual_capture_fps=14.88 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=46 finalize_ms=23 output_bytes=98218
+capture_ms p50=66 p95=70 p99=70 avg=66.7 max=76 n=16
+composite_ms p50=16 p95=35 p99=35 avg=21.1 max=44 n=16
+encode_ms p50=2 p95=3 p99=3 avg=2.2 max=6 n=16
+cpu% avg=5.4 peak=6.5 | ws_mb avg=90 peak=113 | private_peak_mb=132
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=542 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0064.mp4
+--- cycle 65 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.20 actual_capture_fps=14.97 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=27 finalize_ms=15 output_bytes=100906
+capture_ms p50=66 p95=71 p99=71 avg=65.6 max=73 n=16
+composite_ms p50=18 p95=24 p99=24 avg=18.7 max=28 n=16
+encode_ms p50=2 p95=6 p99=6 avg=2.6 max=8 n=16
+cpu% avg=5.8 peak=6.5 | ws_mb avg=90 peak=115 | private_peak_mb=132
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=544 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0065.mp4
+--- cycle 66 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.02 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=21 finalize_ms=18 output_bytes=100906
+capture_ms p50=64 p95=70 p99=70 avg=62.2 max=73 n=16
+composite_ms p50=12 p95=15 p99=15 avg=11.9 max=17 n=16
+encode_ms p50=1 p95=1 p99=1 avg=1.1 max=2 n=16
+cpu% avg=6.6 peak=8.2 | ws_mb avg=91 peak=115 | private_peak_mb=134
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=545 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0066.mp4
+--- cycle 67 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.22 actual_capture_fps=15.17 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=38 finalize_ms=18 output_bytes=100906
+capture_ms p50=53 p95=57 p99=57 avg=52.2 max=58 n=16
+composite_ms p50=8 p95=9 p99=9 avg=7.9 max=13 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=3.6 peak=5.5 | ws_mb avg=86 peak=115 | private_peak_mb=132
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=546 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0067.mp4
+--- cycle 68 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=17 dropped=0 written=17 queue_hwm=1
+wall_s=1.25 actual_capture_fps=15.22 mp4_duration_s=1.13 mp4_samples=17
+encoder_init_ms=73 finalize_ms=9 output_bytes=101172
+capture_ms p50=59 p95=62 p99=62 avg=57.0 max=62 n=17
+composite_ms p50=13 p95=17 p99=17 avg=12.7 max=22 n=17
+encode_ms p50=1 p95=2 p99=2 avg=1.2 max=3 n=17
+cpu% avg=7.3 peak=7.6 | ws_mb avg=92 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=4 | proc_handles_peak=546 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0068.mp4
+--- cycle 69 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.13 actual_capture_fps=15.31 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=23 output_bytes=100906
+capture_ms p50=47 p95=55 p99=55 avg=48.6 max=58 n=16
+composite_ms p50=7 p95=10 p99=10 avg=7.9 max=13 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.3 max=1 n=16
+cpu% avg=5.0 peak=6.9 | ws_mb avg=93 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=546 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0069.mp4
+--- cycle 70 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.10 actual_capture_fps=15.32 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=8 finalize_ms=24 output_bytes=100906
+capture_ms p50=41 p95=45 p99=45 avg=41.4 max=49 n=16
+composite_ms p50=7 p95=8 p99=8 avg=7.0 max=9 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=16
+cpu% avg=3.8 peak=5.2 | ws_mb avg=89 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=548 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0070.mp4
+--- cycle 71 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.51 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=54 finalize_ms=10 output_bytes=100906
+capture_ms p50=32 p95=61 p99=61 avg=40.0 max=63 n=16
+composite_ms p50=6 p95=11 p99=11 avg=7.3 max=13 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=16
+cpu% avg=4.0 peak=4.5 | ws_mb avg=101 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=548 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0071.mp4
+--- cycle 72 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.08 actual_capture_fps=15.45 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=6 finalize_ms=14 output_bytes=100906
+capture_ms p50=36 p95=39 p99=39 avg=35.9 max=44 n=16
+composite_ms p50=6 p95=8 p99=8 avg=6.7 max=10 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=16
+cpu% avg=3.5 peak=3.7 | ws_mb avg=86 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=4 | proc_handles_peak=538 | threads_peak=27
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0072.mp4
+--- cycle 73 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.13 actual_capture_fps=14.91 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=8 finalize_ms=20 output_bytes=100906
+capture_ms p50=38 p95=58 p99=58 avg=45.4 max=73 n=16
+composite_ms p50=7 p95=13 p99=13 avg=8.2 max=14 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.3 max=1 n=16
+cpu% avg=4.2 peak=6.2 | ws_mb avg=98 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 4 peak=4 | proc_handles_peak=540 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0073.mp4
+--- cycle 74 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.08 actual_capture_fps=15.37 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=7 finalize_ms=17 output_bytes=100906
+capture_ms p50=38 p95=41 p99=41 avg=37.8 max=47 n=16
+composite_ms p50=7 p95=8 p99=8 avg=7.0 max=11 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=16
+cpu% avg=3.1 peak=4.0 | ws_mb avg=92 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=540 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0074.mp4
+--- cycle 75 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.35 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=28 finalize_ms=13 output_bytes=100906
+capture_ms p50=41 p95=43 p99=43 avg=41.1 max=48 n=16
+composite_ms p50=6 p95=7 p99=7 avg=6.2 max=7 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=3.1 peak=3.3 | ws_mb avg=95 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=540 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0075.mp4
+--- cycle 76 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.10 actual_capture_fps=15.30 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=14 finalize_ms=14 output_bytes=100906
+capture_ms p50=49 p95=54 p99=54 avg=49.1 max=63 n=16
+composite_ms p50=7 p95=9 p99=9 avg=7.1 max=10 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=16
+cpu% avg=3.8 peak=4.2 | ws_mb avg=104 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=540 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0076.mp4
+--- cycle 77 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.38 actual_capture_fps=14.84 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=36 finalize_ms=20 output_bytes=100906
+capture_ms p50=63 p95=72 p99=72 avg=56.9 max=73 n=16
+composite_ms p50=14 p95=30 p99=30 avg=16.2 max=41 n=16
+encode_ms p50=1 p95=2 p99=2 avg=1.1 max=6 n=16
+cpu% avg=4.2 peak=7.3 | ws_mb avg=83 peak=115 | private_peak_mb=133
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=541 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0077.mp4
+--- cycle 78 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.09 actual_capture_fps=15.49 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=16 finalize_ms=22 output_bytes=154111
+capture_ms p50=33 p95=51 p99=51 avg=37.2 max=54 n=16
+composite_ms p50=6 p95=13 p99=13 avg=7.7 max=15 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=4.4 peak=4.6 | ws_mb avg=99 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=542 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0078.mp4
+--- cycle 79 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.36 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=38 finalize_ms=16 output_bytes=98833
+capture_ms p50=31 p95=41 p99=41 avg=34.1 max=42 n=16
+composite_ms p50=6 p95=9 p99=9 avg=6.6 max=9 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=16
+cpu% avg=4.8 peak=6.5 | ws_mb avg=95 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=543 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0079.mp4
+--- cycle 80 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.08 actual_capture_fps=15.43 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=16 output_bytes=121778
+capture_ms p50=41 p95=53 p99=53 avg=43.6 max=62 n=16
+composite_ms p50=7 p95=8 p99=8 avg=7.0 max=13 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=16
+cpu% avg=5.4 peak=5.5 | ws_mb avg=83 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=542 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0080.mp4
+--- cycle 81 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.06 actual_capture_fps=15.57 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=5 finalize_ms=6 output_bytes=93953
+capture_ms p50=28 p95=30 p99=30 avg=28.1 max=30 n=16
+composite_ms p50=6 p95=6 p99=6 avg=5.8 max=6 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=16
+cpu% avg=3.3 peak=3.6 | ws_mb avg=85 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=543 | threads_peak=27
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0081.mp4
+--- cycle 82 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.05 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=7 finalize_ms=12 output_bytes=93953
+capture_ms p50=48 p95=70 p99=70 avg=54.3 max=70 n=16
+composite_ms p50=7 p95=18 p99=18 avg=10.8 max=22 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.6 max=4 n=16
+cpu% avg=4.6 peak=6.6 | ws_mb avg=102 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=546 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0082.mp4
+--- cycle 83 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.40 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=25 finalize_ms=24 output_bytes=93953
+capture_ms p50=38 p95=41 p99=41 avg=38.5 max=41 n=16
+composite_ms p50=6 p95=6 p99=6 avg=5.8 max=7 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=16
+cpu% avg=2.9 peak=3.0 | ws_mb avg=98 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 4 peak=4 | proc_handles_peak=546 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0083.mp4
+--- cycle 84 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.43 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=7 finalize_ms=43 output_bytes=93953
+capture_ms p50=34 p95=40 p99=40 avg=34.6 max=42 n=16
+composite_ms p50=6 p95=8 p99=8 avg=6.5 max=9 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=16
+cpu% avg=3.5 peak=5.3 | ws_mb avg=96 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=548 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0084.mp4
+--- cycle 85 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.43 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=10 finalize_ms=41 output_bytes=93953
+capture_ms p50=39 p95=45 p99=45 avg=41.0 max=56 n=16
+composite_ms p50=6 p95=8 p99=8 avg=7.0 max=15 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=3.9 peak=4.8 | ws_mb avg=98 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=548 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0085.mp4
+--- cycle 86 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.12 actual_capture_fps=15.10 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=13 finalize_ms=16 output_bytes=94278
+capture_ms p50=43 p95=59 p99=59 avg=46.1 max=64 n=16
+composite_ms p50=8 p95=12 p99=12 avg=8.6 max=12 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.5 max=1 n=16
+cpu% avg=4.1 peak=4.6 | ws_mb avg=100 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=548 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0086.mp4
+--- cycle 87 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.20 actual_capture_fps=15.26 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=62 finalize_ms=41 output_bytes=95000
+capture_ms p50=40 p95=47 p99=47 avg=41.3 max=48 n=16
+composite_ms p50=6 p95=7 p99=7 avg=6.1 max=8 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.1 max=1 n=16
+cpu% avg=3.0 peak=4.4 | ws_mb avg=91 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=4 | proc_handles_peak=549 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0087.mp4
+--- cycle 88 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.38 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=74 finalize_ms=11 output_bytes=95929
+capture_ms p50=36 p95=40 p99=40 avg=36.8 max=42 n=16
+composite_ms p50=6 p95=8 p99=8 avg=6.4 max=9 n=16
+encode_ms p50=0 p95=0 p99=0 avg=0.1 max=1 n=16
+cpu% avg=2.8 peak=5.3 | ws_mb avg=91 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=549 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0088.mp4
+--- cycle 89 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.15 actual_capture_fps=15.41 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=7 finalize_ms=57 output_bytes=93963
+capture_ms p50=35 p95=40 p99=40 avg=36.0 max=42 n=16
+composite_ms p50=6 p95=8 p99=8 avg=7.3 max=24 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=2 n=16
+cpu% avg=2.8 peak=4.2 | ws_mb avg=81 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=4 | proc_handles_peak=550 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0089.mp4
+--- cycle 90 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.40 actual_capture_fps=15.47 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=23 finalize_ms=319 output_bytes=96930
+capture_ms p50=41 p95=53 p99=53 avg=41.7 max=55 n=16
+composite_ms p50=7 p95=11 p99=11 avg=7.8 max=11 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=2 n=16
+cpu% avg=4.2 peak=6.5 | ws_mb avg=81 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=552 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0090.mp4
+--- cycle 91 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.14 actual_capture_fps=15.17 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=33 finalize_ms=17 output_bytes=93963
+capture_ms p50=34 p95=51 p99=51 avg=37.1 max=53 n=16
+composite_ms p50=7 p95=11 p99=11 avg=7.5 max=12 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=5.2 peak=6.2 | ws_mb avg=94 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=553 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0091.mp4
+--- cycle 92 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.17 actual_capture_fps=15.00 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=12 finalize_ms=12 output_bytes=93963
+capture_ms p50=62 p95=70 p99=70 avg=61.4 max=71 n=16
+composite_ms p50=11 p95=18 p99=18 avg=11.6 max=22 n=16
+encode_ms p50=1 p95=2 p99=2 avg=1.0 max=2 n=16
+cpu% avg=6.5 peak=6.8 | ws_mb avg=100 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=552 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0092.mp4
+--- cycle 93 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.11 actual_capture_fps=15.34 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=14 finalize_ms=14 output_bytes=93963
+capture_ms p50=49 p95=66 p99=66 avg=50.1 max=69 n=16
+composite_ms p50=8 p95=12 p99=12 avg=8.1 max=13 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.6 max=1 n=16
+cpu% avg=5.2 peak=5.2 | ws_mb avg=100 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=552 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0093.mp4
+--- cycle 94 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.20 actual_capture_fps=15.38 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=9 finalize_ms=19 output_bytes=93963
+capture_ms p50=37 p95=47 p99=47 avg=37.0 max=49 n=16
+composite_ms p50=7 p95=9 p99=9 avg=7.5 max=12 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.3 max=1 n=16
+cpu% avg=3.3 peak=5.7 | ws_mb avg=87 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=552 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0094.mp4
+--- cycle 95 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.22 actual_capture_fps=14.94 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=62 finalize_ms=53 output_bytes=94546
+capture_ms p50=45 p95=61 p99=61 avg=48.5 max=70 n=16
+composite_ms p50=7 p95=10 p99=10 avg=7.9 max=14 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.4 max=1 n=16
+cpu% avg=6.1 peak=7.8 | ws_mb avg=98 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=4 | proc_handles_peak=552 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0095.mp4
+--- cycle 96 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.13 actual_capture_fps=15.15 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=16 finalize_ms=15 output_bytes=95338
+capture_ms p50=60 p95=69 p99=69 avg=60.9 max=71 n=16
+composite_ms p50=10 p95=12 p99=12 avg=10.1 max=12 n=16
+encode_ms p50=1 p95=1 p99=1 avg=0.7 max=1 n=16
+cpu% avg=6.8 peak=7.8 | ws_mb avg=82 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=550 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0096.mp4
+--- cycle 97 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.33 actual_capture_fps=15.11 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=13 finalize_ms=147 output_bytes=119566
+capture_ms p50=54 p95=64 p99=64 avg=51.8 max=71 n=16
+composite_ms p50=10 p95=64 p99=64 avg=26.1 max=92 n=16
+encode_ms p50=1 p95=3 p99=3 avg=1.1 max=4 n=16
+cpu% avg=4.8 peak=6.0 | ws_mb avg=94 peak=115 | private_peak_mb=131
+gdi_handles 0 -> 3 peak=3 | proc_handles_peak=550 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0097.mp4
+--- cycle 98 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.46 actual_capture_fps=15.23 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=155 finalize_ms=228 output_bytes=93491
+capture_ms p50=56 p95=70 p99=70 avg=58.2 max=81 n=16
+composite_ms p50=8 p95=24 p99=24 avg=15.4 max=83 n=16
+encode_ms p50=1 p95=2 p99=2 avg=0.9 max=2 n=16
+cpu% avg=4.5 peak=5.9 | ws_mb avg=95 peak=116 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=551 | threads_peak=28
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0098.mp4
+--- cycle 99 ---
+state=COMPLETED error=-
+monitor=\\.\DISPLAY1 primary=true rect=1920x1080@(0,0) profile=ultra-low 540p15
+encoder=<unidentified MFT clsid=?> [sw] verified_hw=Some(false)
+captured=16 dropped=0 written=16 queue_hwm=1
+wall_s=1.16 actual_capture_fps=15.34 mp4_duration_s=1.07 mp4_samples=16
+encoder_init_ms=39 finalize_ms=27 output_bytes=94207
+capture_ms p50=34 p95=53 p99=53 avg=37.3 max=58 n=16
+composite_ms p50=7 p95=9 p99=9 avg=7.1 max=10 n=16
+encode_ms p50=0 p95=1 p99=1 avg=0.2 max=1 n=16
+cpu% avg=3.8 peak=4.4 | ws_mb avg=89 peak=116 | private_peak_mb=131
+gdi_handles 0 -> 0 peak=3 | proc_handles_peak=552 | threads_peak=29
+output=E:\vibecode\screenrecorder\sco-screen-recorder-v3\benchmarks\cycle_0099.mp4
+gdi_handles session-start baseline=0

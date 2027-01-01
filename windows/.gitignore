@@ -1,0 +1,32 @@
+# Cargo build cache lives outside the repo via .cargo/config.toml
+# (C:/Users/locnd/cargo-target/sco-v3) — ignore it anyway for other machines.
+/target
+
+# Benchmark artifacts: text reports are tracked (small evidence);
+# videos and raw dumps stay local — reports + manifest suffice.
+benchmarks/*.raw
+benchmarks/*.mp4
+benchmarks/*.part.mp4
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
+
+# Post-fix run artifacts (local evidence, reports copied to benchmarks/)
+/target-fix
+/artifacts-postfix
+/rec_*.mp4
+/cycle_*.mp4
+
+# In-flight post-fix matrix outputs — un-ignore after runs complete
+benchmarks/pf_*.mp4
+benchmarks/pf_*.part.mp4
+
+# Local test recordings anywhere at repo root
+/*.mp4
+/*.part.mp4
+/*.json
+
+# F6 packaging output — do not commit dist artifacts
+/dist

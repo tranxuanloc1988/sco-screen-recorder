@@ -1,0 +1,14 @@
+[package]
+name = "spike-egui-wgpu"
+version = "0.1.0"
+edition = "2021"
+description = "D2 GUI spike: egui/eframe + wgpu renderer"
+
+[dependencies]
+eframe = { version = "0.33", default-features = false, features = [
+    "wgpu",
+    "default_fonts",
+] }
+# eframe pins egui-wgpu with default-features=false -> no GPU backend.
+# Re-enable default backends (dx12/vulkan/gles/wgsl) via feature unification.
+egui-wgpu = { version = "0.33.3", default-features = true }
