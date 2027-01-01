@@ -3,6 +3,9 @@
 Free, open-source screen recorder for **Windows** and **macOS** — native
 Rust engine, no Electron, no FFmpeg.
 
+![SCO Screen Recorder V3 — main window](screenshots/sco-main.png)
+![REC toolbar — floats over the taskbar](screenshots/sco-toolbar.png)
+
 | Platform | Source | Download |
 |---|---|---|
 | Windows 10/11 (x64) | [`windows/`](windows/) | [Releases](../../releases) — setup.exe / portable zip / MSIX |
